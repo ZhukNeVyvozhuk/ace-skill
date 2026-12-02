@@ -1,0 +1,41 @@
+{
+  "formatVersion": "1.0",
+  "engine": "janitorai-lorebook-script",
+  "books": [
+    {
+      "source": "01-claude-niel-core-appearance-voice.json",
+      "target": "lorebooks/janitor/01-claude-niel-core-appearance-voice.janitor.json",
+      "character": "Claude Niel 01 — Core, Appearance & Voice",
+      "entries": 7
+    },
+    {
+      "source": "02-claude-niel-mind-and-trust.json",
+      "target": "lorebooks/janitor/02-claude-niel-mind-and-trust.janitor.json",
+      "character": "Claude Niel 02 — Mind & Trust",
+      "entries": 15
+    },
+    {
+      "source": "03-claude-niel-history-and-circle.json",
+      "target": "lorebooks/janitor/03-claude-niel-history-and-circle.janitor.json",
+      "character": "Claude Niel 03 — History, Cabaret & Circle",
+      "entries": 16
+    },
+    {
+      "source": "04-claude-niel-habits-places-intimacy.json",
+      "target": "lorebooks/janitor/04-claude-niel-habits-places-intimacy.janitor.json",
+      "character": "Claude Niel 04 — Habits, Places & Intimacy",
+      "entries": 24
+    }
+  ],
+  "totals": {
+    "entries": 62,
+    "keysRu": 2071,
+    "keysAscii": 252,
+    "gated": 4,
+    "delayed": 4,
+    "recursionOpen": 59,
+    "constant": 1,
+    "labelsRemoved": 75,
+    "unparsedRegex": 0
+  }
+}

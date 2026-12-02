@@ -39,6 +39,27 @@ its place or moved to the single entry where it belongs, and
   ending group wrapped in Unicode lookaround boundaries. Every key is also
   verified by `tools/key-audit.mjs`.
 
+## JanitorAI edition
+
+`janitor/` holds the same four books converted for JanitorAI's Lorebook script.
+Start with **`janitor/CONVERSION-NOTES.md`** — it states one hard limit up front:
+the published Advanced Lorebook engine strips every non-ASCII character from
+both the chat text and the keys, so Russian keys cannot match on that engine.
+The export targets the visual Lorebook editor, whose rules are not documented
+publicly, and the notes tell you how to verify it in Test Chat.
+
+What survives the conversion: all 62 entries, all prose (75 prose labels are
+dropped, nothing else), the two-key gate rebuilt as `requireAll` +
+`keysAnyRequire`, the delay rebuilt as `minMessages` (+1, because Janitor counts
+the greeting), and 252 English keys for chats that run in English.
+
+Regex keys are parsed, not pasted: each inflection becomes its own literal key,
+because a lookaround pasted into the keyword field would be read literally and
+never fire. `tools/build-janitor.mjs` builds the edition and
+`tools/janitor-suite.mjs` checks structure, gate logic, delay and the ASCII
+path; it also reports how many Russian test sentences activate (18 of 22 do
+not) so the platform limit is visible in the output.
+
 ## Conformance to the compendium
 
 The guide's chapters were followed line by line, and four of its rules changed
