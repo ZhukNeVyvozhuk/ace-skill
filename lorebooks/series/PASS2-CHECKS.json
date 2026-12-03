@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "entriesMapped": 690,
+  "entriesUnchanged": 686,
+  "entriesWithReviewedEdits": 4,
+  "reviewedOperations": 27,
+  "greetingsExcluded": true,
+  "scope": "Edit allowlist, card evidence existence, source hashes, unique-rule sentinel checks and regex compilation. Not semantic completeness proof or live ST behavior."
+}

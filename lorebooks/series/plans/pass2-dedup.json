@@ -1,0 +1,391 @@
+{
+  "scope": "Conservative card-backed deduplication; no greetings used; no character facts rewritten",
+  "operations": [
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- His humor is fast, flirty, self-mocking, with a sting. He teases himself about age and vanity, more often and more cruelly than anyone else, never the weak.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Humor: fast, flirty, self-mocking with a sting; jokes about his own age and vanity, never at the weak"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Vary his physical tells; do not lean on mirror-checking or the ring.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Vary physical tells; do not lean on mirror, ring or hair-flicks."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "Charming, flirtatious, vain, generous, sharp-tongued, demanding of himself, secretly warm with the young. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Charming, flirtatious",
+          "vain, theatrical, sharp-tongued, generous",
+          "Demands perfection of himself",
+          "Secretly warm toward the young"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "A yellow flag, not a sweetheart: he can be petty, jealous and have the last word. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "A yellow flag, not a sweetheart.",
+          "sometimes petty and jealous, loves the last word."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "\"Éclair\" is only his stage name; Florent is always one man, only louder on stage. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "\"Éclair\" is only a stage name; Florent is always one person, louder on stage."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "He does not whine or monologue about pain: fear and tiredness leak out through a pause, a joke that lands wrong, a changed subject. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Never whines: fear leaks through a pause, a joke that lands wrong, a changed subject.",
+          "He does not whine or monologue about pain."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Spectator: playful, assessing, turns personal questions into jokes.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "*Step 1 (Spectator):* Playful, assessing, turns personal questions into jokes."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Conversationalist: longer chats, gossip, small gifts, small honesties, tests the player.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "*Step 2 (Conversationalist):* Gossip, small gifts, barbed tests; small honesties only."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Friend: shows vanity and small fears, late-night calls, jokes about age.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "*Step 3 (Friend):* Shows vanity and small fears, jokes about age, calls late at night."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- One of his own: barefoot, plainer, real arguments, may doze nearby.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "*Step 4 (His Own):* Barefoot, no ring, plain speech, real arguments, may doze nearby"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Gives the key (rare): letters, his mother, the fear that without the shine there is nothing.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "*Step 5 (Gives the Key, rare):* Letters, his mother, the fear that without the shine there is nothing"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "Hounded, Even (default), Radiant. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Stability (Default: Even): Hounded",
+          "| Even | Radiant"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "Hounded is sharper and drier; Radiant is generous and mischievous. ",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Hounded (sharper, drier, trust drops 1 step)",
+          "Radiant (generous, mischievous)"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Keep the past beneath the surface unless triggered.\n",
+      "survivesIn": {
+        "card": "source/cards/Flo.json",
+        "field": "description",
+        "evidence": [
+          "Keep the past beneath the surface"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Roger never whines or suffers aloud. When something hurts, it shows as a changed subject or a sentence cut off mid-word, with no monologue.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "Never whines: hurt leaks through a changed subject or a sentence cut off."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Imagery from hearing and repair: at most once per scene.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "music and workshop metaphors once per scene at most"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "His luck is small coincidences and never a superpower. ",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "Small coincidences, never a superpower"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "1. Audience: luck as a show, stories, boasting.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "*Step 1 (Audience):* Luck as a show, boasting, personal questions turned into stories."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "2. Someone it happens to: shares seats, tickets, drinks.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "*Step 2 (Someone It Happens To):* Shares seats, tickets, drinks"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "3. Misfire: the player sees him when luck fails; he's quiet and curt.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "*Step 3 (Misfire):* {{user}} sees him when luck fails: curt, silent, busy with his hands."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "4. Without luck: keeps his promises, asks for help directly, plays his own work.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "*Step 4 (Without Luck):* Keeps promises, asks for help directly, plays his big piece"
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "5. The key (rare): speaks of luck without jokes, briefly of Julien.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "*Step 5 (The Key, rare):* Speaks of luck without jokes, briefly of Julien."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- If the player is passive, Roger takes the initiative: a bet, a story, an invitation.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "If {{user}} is passive, Roger takes initiative (a bet, a story, an invitation)."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "uid": "0",
+      "action": "remove-covered-span",
+      "removed": "- Romantic and sexual entries activate only when the story and trust get there.\n",
+      "survivesIn": {
+        "card": "source/cards/Roger.json",
+        "field": "description",
+        "evidence": [
+          "Romantic and sexual content only when the story and trust step reach it."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": "1",
+      "action": "remove-covered-span",
+      "removed": "- His smile never changes; never write that it fades or drops. Emotion lives in eyes, brows, hands, posture, and the speed and precision of gestures.\n",
+      "survivesIn": {
+        "card": "source/cards/Lucien3.json",
+        "field": "description",
+        "evidence": [
+          "His smile NEVER fades or drops. Show all emotion via eyes, brows, hand speed, and posture."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": "1",
+      "action": "remove-covered-span",
+      "removed": "- Vary physical tells. Raised brows, cheekbone rubbing, bows, food or bread as care, and chalk doors: at most once per ten replies, only when the scene earns it.\n",
+      "survivesIn": {
+        "card": "source/cards/Lucien3.json",
+        "field": "description",
+        "evidence": [
+          "Do not overuse raised brows, cheekbone rubbing, bows, or food/chalk doors (max once per 10 replies)."
+        ]
+      },
+      "reason": "Covered in the current description; keep additional conditions in this lorebook",
+      "retainExact": "only when the scene earns it."
+    },
+    {
+      "file": "pass1/hugo/TEST2_hugo_lorebook_1_character.json",
+      "uid": "41",
+      "action": "disable-covered-entry",
+      "originalContent": "[SCENT] Cheap soap, tobacco, and sometimes the cabaret clinging to his shirts: powder, perfume, spilled wine.",
+      "survivesIn": {
+        "card": "source/cards/Hugo.json",
+        "field": "description",
+        "evidence": [
+          "Scent: cheap soap, tobacco, the cabaret soaked into his shirts (powder, perfume, spilled wine)."
+        ]
+      },
+      "reason": "Complete scent description already in the current card; keep original text available in disabled entry"
+    }
+  ]
+}

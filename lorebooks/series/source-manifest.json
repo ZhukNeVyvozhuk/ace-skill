@@ -1,0 +1,115 @@
+{
+  "note": "Audit snapshots only, not final import package. Card snapshot is the user-authored version, not workspace personality draft.",
+  "books": [
+    {
+      "character": "claude",
+      "file": "source/claude/Claude_Niel_1_Core_Persona-3.json",
+      "sha256": "98728b49be9117ae6e88f587f3f5bfe7fd1e8eef531f5df1aa9c06441737e0dd"
+    },
+    {
+      "character": "claude",
+      "file": "source/claude/Claude_Niel_2_History_and_Cast-3.json",
+      "sha256": "20370bc2b0abd6639c23ffc05d141e1f8ea508834d9a4eb051f79215534c2251"
+    },
+    {
+      "character": "claude",
+      "file": "source/claude/Claude_Niel_3_World_Places_and_Secrets-3.json",
+      "sha256": "4e5c83e0f15cc2e9bc88077907b81ad6018aef6ec8b2f103864037dab65506f5"
+    },
+    {
+      "character": "claude",
+      "file": "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "sha256": "53e9fd58b5909e1f9e1f2483f62459eaec7189900083d29e9096bb097c719e67"
+    },
+    {
+      "character": "hugo",
+      "file": "source/hugo/TEST2_hugo_lorebook_1_character.json",
+      "sha256": "2e8804cb676d4ab21ea6e5d20ce34ba906fe31ac0d098286847489cb48092bf7"
+    },
+    {
+      "character": "hugo",
+      "file": "source/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "sha256": "a8791155b32b3f069e3bfcf73462cf21c3db76a5550686b1a6d4645c9291c3c8"
+    },
+    {
+      "character": "hugo",
+      "file": "source/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json",
+      "sha256": "03bb01443248e208f8ff1bfb9f30e0b513a0d2bbd80d80d391f2c8ed52bde7b8"
+    },
+    {
+      "character": "hugo",
+      "file": "source/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "sha256": "153e5cb629d5c2a4231fa2712131f5dfaa86b491c8b451f02b86aa326bf44338"
+    },
+    {
+      "character": "florent",
+      "file": "source/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "sha256": "5a6e29a348455e31993e24e10c8a9637e4d99a9324189be02c6ab40146dfb6c2"
+    },
+    {
+      "character": "florent",
+      "file": "source/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "sha256": "b27a7699f25df349fabc09c850e0c35f82837d2420c58250acd7103e89564e28"
+    },
+    {
+      "character": "florent",
+      "file": "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "sha256": "8afa20af72f8e2d6dee67b144e2aacfe0c9aa16b3d9f1ab22e3f966c28cdd2c2"
+    },
+    {
+      "character": "florent",
+      "file": "source/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "sha256": "a055e62137cec1d624645ef157b009ab4ffb74054a2809445338a04cc2b56758"
+    },
+    {
+      "character": "lucien",
+      "file": "source/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "sha256": "6921c0187fbfb482a3ccfdc2ef685d8dd77a513e3ae8b556b65bed550ba4e1dc"
+    },
+    {
+      "character": "lucien",
+      "file": "source/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "sha256": "7d04314addfe7af830904d95fa5ce2d5bd0ab83b3f63736e6c526c69bb366a01"
+    },
+    {
+      "character": "lucien",
+      "file": "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "sha256": "a95ee1cfeceb8af3d3a3f221154e9c45db8309075d76185bcc193d7703d00705"
+    },
+    {
+      "character": "lucien",
+      "file": "source/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "sha256": "3274c34da2f18008e663f757f13eac3ba61dd5c978fc35434d6e0a6356e6f5cc"
+    },
+    {
+      "character": "roger",
+      "file": "source/roger/Roger_LB1_Identity_Appearance_Origins.json",
+      "sha256": "d480b13d3b0b0cf8f268c304d0b47ccbc10b1d29cb8960be43fa1291fd61a1f4"
+    },
+    {
+      "character": "roger",
+      "file": "source/roger/Roger_LB2_Personality_Psychology_Trust.json",
+      "sha256": "89a3685f6eda4ee2499a001c7e20d2c4c28d67078eeff9953899619948e4544e"
+    },
+    {
+      "character": "roger",
+      "file": "source/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "sha256": "3e2ba7b82c04ce7209b9613e806804ead0dec853460a8de3a67e00cb9edf0de4"
+    },
+    {
+      "character": "roger",
+      "file": "source/roger/Roger_LB4_Connections_World_Romance.json",
+      "sha256": "f727b59831fb14f625eda9051e677b8209200ab1a2191803f0b86dd075efa5f5"
+    },
+    {
+      "character": "shared",
+      "file": "source/shared/cabaret-shared-v5.st.json",
+      "sha256": "0c7822ad8c003b7cdc6d8e1471d16ddb8c2912d24f1ffd1f77577641d3f7e7b6"
+    },
+    {
+      "character": "shared",
+      "file": "source/shared/france-1950s-v4.st.json",
+      "sha256": "d6126195968af4cc3bb24af5f0b6ce24d8fa613e6c86cdefc324275c5ace69b4"
+    }
+  ]
+}

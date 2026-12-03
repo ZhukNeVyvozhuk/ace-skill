@@ -1,0 +1,33 @@
+{
+  "excludedFields": [
+    "first_mes",
+    "alternate_greetings"
+  ],
+  "cards": [
+    {
+      "character": "claude",
+      "file": "source/cards/Claude.json",
+      "sha256": "a087a65653bb64b899a51d62b8c1ccc3235804c9f33095dab2a3e3508a94794e"
+    },
+    {
+      "character": "hugo",
+      "file": "source/cards/Hugo.json",
+      "sha256": "2c518fd4165ce75cf2b8bde156cd895da563bdf488b3c9b2edde7d4c0a04444b"
+    },
+    {
+      "character": "florent",
+      "file": "source/cards/Flo.json",
+      "sha256": "9f5dd766c77e595f9b286e25a22e67d93c835c713f250f942e4d480259365d3a"
+    },
+    {
+      "character": "lucien",
+      "file": "source/cards/Lucien3.json",
+      "sha256": "2b49d5f00e50b50a174bd84750d0953fdf8c7ee0d60e748256662ecb4b5a8ba4"
+    },
+    {
+      "character": "roger",
+      "file": "source/cards/Roger.json",
+      "sha256": "27fa161806033532bbf1ab87159248a7a5cc39495d777aca55e51072889dceef"
+    }
+  ]
+}
