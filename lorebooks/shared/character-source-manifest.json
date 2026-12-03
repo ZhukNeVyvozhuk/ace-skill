@@ -1,0 +1,85 @@
+{
+  "purpose": "Reference inventory, not an importable lorebook or completeness certificate",
+  "sources": [
+    {
+      "filename": "Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "sha256": "5a6e29a348455e31993e24e10c8a9637e4d99a9324189be02c6ab40146dfb6c2",
+      "entries": 18
+    },
+    {
+      "filename": "Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "sha256": "b27a7699f25df349fabc09c850e0c35f82837d2420c58250acd7103e89564e28",
+      "entries": 54
+    },
+    {
+      "filename": "Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "sha256": "8afa20af72f8e2d6dee67b144e2aacfe0c9aa16b3d9f1ab22e3f966c28cdd2c2",
+      "entries": 28
+    },
+    {
+      "filename": "Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "sha256": "a055e62137cec1d624645ef157b009ab4ffb74054a2809445338a04cc2b56758",
+      "entries": 59
+    },
+    {
+      "filename": "Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "sha256": "6921c0187fbfb482a3ccfdc2ef685d8dd77a513e3ae8b556b65bed550ba4e1dc",
+      "entries": 23
+    },
+    {
+      "filename": "Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "sha256": "7d04314addfe7af830904d95fa5ce2d5bd0ab83b3f63736e6c526c69bb366a01",
+      "entries": 63
+    },
+    {
+      "filename": "Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "sha256": "a95ee1cfeceb8af3d3a3f221154e9c45db8309075d76185bcc193d7703d00705",
+      "entries": 45
+    },
+    {
+      "filename": "Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "sha256": "3274c34da2f18008e663f757f13eac3ba61dd5c978fc35434d6e0a6356e6f5cc",
+      "entries": 65
+    },
+    {
+      "filename": "Roger_LB1_Identity_Appearance_Origins.json",
+      "sha256": "d480b13d3b0b0cf8f268c304d0b47ccbc10b1d29cb8960be43fa1291fd61a1f4",
+      "entries": 16
+    },
+    {
+      "filename": "Roger_LB2_Personality_Psychology_Trust.json",
+      "sha256": "89a3685f6eda4ee2499a001c7e20d2c4c28d67078eeff9953899619948e4544e",
+      "entries": 53
+    },
+    {
+      "filename": "Roger_LB3_Craft_Speech_Scripts.json",
+      "sha256": "3e2ba7b82c04ce7209b9613e806804ead0dec853460a8de3a67e00cb9edf0de4",
+      "entries": 23
+    },
+    {
+      "filename": "Roger_LB4_Connections_World_Romance.json",
+      "sha256": "f727b59831fb14f625eda9051e677b8209200ab1a2191803f0b86dd075efa5f5",
+      "entries": 55
+    },
+    {
+      "filename": "TEST2_hugo_lorebook_1_character.json",
+      "sha256": "2e8804cb676d4ab21ea6e5d20ce34ba906fe31ac0d098286847489cb48092bf7",
+      "entries": 62
+    },
+    {
+      "filename": "TEST2_hugo_lorebook_2_past_family.json",
+      "sha256": "a8791155b32b3f069e3bfcf73462cf21c3db76a5550686b1a6d4645c9291c3c8",
+      "entries": 13
+    },
+    {
+      "filename": "TEST2_hugo_lorebook_3_cabaret_cast.json",
+      "sha256": "03bb01443248e208f8ff1bfb9f30e0b513a0d2bbd80d80d391f2c8ed52bde7b8",
+      "entries": 14
+    },
+    {
+      "filename": "TEST2_hugo_lorebook_4_intimacy.json",
+      "sha256": "153e5cb629d5c2a4231fa2712131f5dfaa86b491c8b451f02b86aa326bf44338",
+      "entries": 7
+    }
+  ]
+}
