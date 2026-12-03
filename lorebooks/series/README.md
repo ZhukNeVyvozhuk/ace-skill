@@ -69,3 +69,9 @@ Five of 30 exploratory RU/EN pairs yielded different sets. Examples:
 7. Measure whole assembled prompts using actual ST settings. Report light/typical/dense scenes separately; a total file token count is not a per-turn cost.
 
 Current deliverable is a reproducible baseline and review, not a claim that all five sets are finalized or fact-complete. No personal lore content or user card was modified in this pass.
+
+## Subsequent working passes
+
+The baseline-era statements above are historical. Current sanitized cards for all five characters have since been received; see `CARD-INTAKE-RU.md` and `card-manifest.json`. Pass2 and its exact preservation ledger are described in `PASS2-REVIEW-RU.md`.
+
+Pass3 is an **experimental explicit-context gate variant**, not an automatic replacement for pass2. See `PASS3-REVIEW-RU.md`, `PASS3-CHECKS.json`, and `PASS3-VALIDATION.json`: 690 content strings preserved relative to pass2, 59 key/secondary edits, 20/20 schema validations. The broader repository unit suite still has two unresolved failures (language policy and release archive inventory). No measured neutral-fixture token savings or full runtime correctness claim is made.

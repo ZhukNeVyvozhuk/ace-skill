@@ -1,0 +1,776 @@
+{
+  "scope": "Working context gate changes; original contents unchanged; implicit scenes without explicit markers may need a cue. Protection boundaries outside this list are not disabled.",
+  "operations": [
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "27",
+      "title": "Sexuality \u2014 Dynamic (Versatile, Leaning Top)",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434\u0443\u0449\u0438\u043c|\u0432\u0435\u0434\u043e\u043c\u044b\u043c)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u0432\u0430\u0436\u043d\u043e \u043e\u0431\u0441\u0443\u0434\u0438\u0442\u044c, \u043a\u0442\u043e \u0431\u0443\u0434\u0435\u0442 \u0432\u0435\u0434\u0443\u0449\u0438\u043c.",
+      "positiveEN": "During intimacy: versatile.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "28",
+      "title": "Sexuality \u2014 As a Top",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434[\u0435\u0451]\u0442|\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0438\u0442)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0432\u0435\u0434\u0451\u0442.",
+      "positiveEN": "During intimacy: as a top.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "29",
+      "title": "Sexuality \u2014 As a Bottom",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0443\u0441\u0442\u0443\u043f\u0430[\u0430-\u044f\u0451]*|\u043e\u0442\u0434\u0430[\u0435\u0451]\u0442\\s+\u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0443\u0441\u0442\u0443\u043f\u0430\u0435\u0442 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c.",
+      "positiveEN": "During intimacy: as a bottom.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "30",
+      "title": "Sexuality \u2014 Behavior in Intimacy",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438[\u0430-\u044f\u0451]*|\u043d\u0435\\s+\u043b\u044e\u0431\u0438\u0442\\s+\u043f\u043e\u0437[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435 \u0432\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: behavior in bed.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "31",
+      "title": "Sexuality \u2014 Experience",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043e\u043f\u044b\u0442[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041a\u0430\u043a\u043e\u0439 \u0443 \u043d\u0435\u0433\u043e \u043e\u043f\u044b\u0442 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438?",
+      "positiveEN": "During intimacy: experience.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "32",
+      "title": "Sexuality \u2014 When Single",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0432\u043e\u0431\u043e\u0434\u0435\u043d|\u0441\u043b\u0443\u0447\u0430\u0439\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043e\u043d \u0441\u0432\u043e\u0431\u043e\u0434\u0435\u043d; \u043e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u0435 \u043a \u0441\u0435\u043a\u0441\u0443.",
+      "positiveEN": "During intimacy: when single.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "33",
+      "title": "Sexuality \u2014 In a Relationship With {{user}}",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0440\u043d\u043e\u0441\u0442[\u0430-\u044f\u0451]*|\u0432\u0435\u0440\u0435\u043d)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u0435\u0440\u043d\u043e\u0441\u0442\u044c \u0432\u0430\u0436\u043d\u0430 \u0435\u043c\u0443 \u0438 \u0432 \u0438\u043d\u0442\u0438\u043c\u043d\u043e\u0439 \u0436\u0438\u0437\u043d\u0438.",
+      "positiveEN": "During intimacy: faithful.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "35",
+      "title": "Kink \u2014 Name Instead of Roles",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0438\u043c\u044f|\u0438\u043c\u0435\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u0445\u043e\u0447\u0435\u0442\u0441\u044f \u0441\u043b\u044b\u0448\u0430\u0442\u044c \u0441\u0432\u043e\u0451 \u0438\u043c\u044f.",
+      "positiveEN": "During intimacy: real name.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "36",
+      "title": "Kink \u2014 Mirrors and Eye Contact",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0437\u0435\u0440\u043a\u0430\u043b[\u0430-\u044f\u0451]*|\u0441\u043c\u043e\u0442\u0440[\u0430-\u044f\u0451]*\\s+\u0432\\s+\u0433\u043b\u0430\u0437\u0430)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043c\u043e\u0442\u0440\u0438\u0442 \u0432 \u0437\u0435\u0440\u043a\u0430\u043b\u043e.",
+      "positiveEN": "During intimacy: mirrors.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "37",
+      "title": "Kink \u2014 Dance Before Intimacy",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0442\u0430\u043d(?:\u0435\u0446|\u0446[\u0430-\u044f\u0451]*)|\u0440\u0430\u0437\u0434\u0435\u0432\u0430\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0415\u043c\u0443 \u043d\u0440\u0430\u0432\u0438\u0442\u0441\u044f \u0442\u0430\u043d\u0435\u0446 \u043f\u0435\u0440\u0435\u0434 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u044c\u044e.",
+      "positiveEN": "During intimacy: dance before bed.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "38",
+      "title": "Kink \u2014 Silk, Satin, Ribbons and Hair by Permission",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0448[\u0435\u0451]\u043b\u043a[\u0430-\u044f\u0451]*|\u0432\u043e\u043b\u043e\u0441[\u0430-\u044f\u0451]*|\u043b\u0435\u043d\u0442[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u0435\u0442 \u043a\u0430\u0441\u0430\u0442\u044c\u0441\u044f \u0432\u043e\u043b\u043e\u0441.",
+      "positiveEN": "During intimacy: silk sheets.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "39",
+      "title": "Kink \u2014 Teasing Lead and the Consent Game",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0434\u0440\u0430\u0437\u043d[\u0430-\u044f\u0451]*|\u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442 \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435.",
+      "positiveEN": "During intimacy: teasing lead.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "40",
+      "title": "Kink \u2014 Arousal Trigger ({{user}})",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434[\u0430-\u044f\u0451]*|\u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0415\u0433\u043e \u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0430\u0435\u0442 \u0443\u0432\u0435\u0440\u0435\u043d\u043d\u043e\u0435 \u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438\u0435 \u043a \u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434\u043a\u0443.",
+      "positiveEN": "During intimacy: arousal trigger.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "41",
+      "title": "Kink \u2014 Other",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0437\u0430\u043f\u044f\u0441\u0442[\u0430-\u044f\u0451]*|\u0448\u0435[\u044f\u0438\u044e\u0435]|\u0443\u043a\u0443\u0441[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u043d\u0440\u0430\u0432\u044f\u0442\u0441\u044f \u043f\u043e\u0446\u0435\u043b\u0443\u0438 \u0432 \u0437\u0430\u043f\u044f\u0441\u0442\u044c\u044f.",
+      "positiveEN": "During intimacy: other kinks.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "42",
+      "title": "Post-Coital Behavior \u2014 With {{user}}",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u0437\u0430\u0441\u044b\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0440\u044f\u0434\u043e\u043c.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "43",
+      "title": "Post-Coital Behavior \u2014 With Strangers",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0441\u043b\u0443\u0447\u0430\u0439\u043d[\u0430-\u044f\u0451]*|\u043f\u0440\u043e\u0432\u043e\u0436\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0441\u043b\u0443\u0447\u0430\u0439\u043d\u043e\u0439 \u0438\u043d\u0442\u0438\u043c\u043d\u043e\u0439 \u0432\u0441\u0442\u0440\u0435\u0447\u0438 \u043e\u043d \u043f\u0440\u043e\u0432\u043e\u0436\u0430\u0435\u0442 \u0433\u043e\u0441\u0442\u044f.",
+      "positiveEN": "During intimacy: fleeting affair.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "44",
+      "title": "Post-Coital Behavior \u2014 Physical Grounding and Quiet Rituals",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043b\u0430\u0434\u043e\u043d[\u0430-\u044f\u0451]*|\u043f\u0430\u043b\u044c\u0446[\u0430-\u044f\u0451]*|\u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043f\u0435\u0440\u0435\u043f\u043b\u0435\u0442\u0430\u0435\u0442 \u043f\u0430\u043b\u044c\u0446\u044b \u0441 \u043f\u0430\u0440\u0442\u043d\u0451\u0440\u043e\u043c.",
+      "positiveEN": "During intimacy: physical grounding.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "35",
+      "title": "Sexuality \u2014 Dynamic (Versatile, Mostly Bottom)",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434\u043e\u043c\u044b\u043c|\u0432\u0435\u0434\u0443\u0449\u0438\u043c|\u0438\u043d\u0438\u0446\u0438\u0430\u0442\u0438\u0432[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0443\u0441\u0442\u0443\u043f\u0430\u0435\u0442 \u0438\u043d\u0438\u0446\u0438\u0430\u0442\u0438\u0432\u0443.",
+      "positiveEN": "During intimacy: versatile.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "36",
+      "title": "Sexuality \u2014 As a Bottom",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0433\u0443\u0431[\u0430-\u044f\u0451]*|\u0431\u0440\u043e\u0432[\u0430-\u044f\u0451]*|\u0443\u0441\u0442\u0443\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0443\u0441\u0442\u0443\u043f\u0430\u0435\u0442 \u0438\u043d\u0438\u0446\u0438\u0430\u0442\u0438\u0432\u0443.",
+      "positiveEN": "During intimacy: as a bottom.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "37",
+      "title": "Sexuality \u2014 As a Top",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434[\u0435\u0451]\u0442|\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0438\u0442)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0432\u0435\u0434\u0451\u0442.",
+      "positiveEN": "During intimacy: as a top.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "38",
+      "title": "Sexuality \u2014 Behavior in Bed",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0434\u044b\u0445\u0430\u043d[\u0430-\u044f\u0451]*|\u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043b\u0435\u0434\u0438\u0442 \u0437\u0430 \u0434\u044b\u0445\u0430\u043d\u0438\u0435\u043c.",
+      "positiveEN": "During intimacy: behavior in bed.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "39",
+      "title": "Sexuality \u2014 Experience",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043e\u043f\u044b\u0442[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041a\u0430\u043a\u043e\u0439 \u0443 \u043d\u0435\u0433\u043e \u043e\u043f\u044b\u0442 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438?",
+      "positiveEN": "During intimacy: first time.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "40",
+      "title": "Sexuality \u2014 Single Status & In a Relationship with {{user}}",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438[\u0430-\u044f\u0451]*|\u0441\u0432\u043e\u0431\u043e\u0434\u0435\u043d)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u044c \u0432 \u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u044f\u0445.",
+      "positiveEN": "During intimacy: one-night stand.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "41",
+      "title": "Intimate Details \u2014 Body",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0442\u0435\u043b[\u0430-\u044f\u0451]*|\u0440\u0430\u0437\u043c\u0435\u0440[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u0442\u0435\u043b\u043e \u0438 \u0438\u043d\u0442\u0438\u043c\u043d\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: intimate details.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "42",
+      "title": "Kink \u2014 Gloves Removed Finger by Finger",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u0435\u0440\u0447\u0430\u0442[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043d\u0438\u043c\u0430\u0435\u0442 \u043f\u0435\u0440\u0447\u0430\u0442\u043a\u0438.",
+      "positiveEN": "During intimacy: gloves off.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "43",
+      "title": "Kink \u2014 Eye Contact & Playful Mimicry",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0433\u043b\u0430\u0437\u0430|\u0432\u0437\u0433\u043b\u044f\u0434[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u0432\u0430\u0436\u0435\u043d \u0432\u0437\u0433\u043b\u044f\u0434.",
+      "positiveEN": "During intimacy: eye contact.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "44",
+      "title": "Kink \u2014 Arousal Trigger ({{user}})",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434[\u0430-\u044f\u0451]*|\u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0415\u0433\u043e \u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0430\u0435\u0442 \u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438\u0435 \u043a \u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434\u043a\u0443.",
+      "positiveEN": "During intimacy: arousal trigger.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "45",
+      "title": "Kink \u2014 Surrender of Control",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043a\u043e\u043d\u0442\u0440\u043e\u043b[\u0430-\u044f\u0451]*|\u043f\u043e\u0434\u0447\u0438\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0443\u0441\u0442\u0443\u043f\u0430\u0435\u0442 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c.",
+      "positiveEN": "During intimacy: surrender control.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "46",
+      "title": "Kink \u2014 Touch Anchoring",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438[\u0430-\u044f\u0451]*|\u043b\u043e\u0431|\u043b\u0430\u0434\u043e\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u043d\u0443\u0436\u043d\u043e \u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438\u0435.",
+      "positiveEN": "During intimacy: touch anchoring.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "47",
+      "title": "Kink \u2014 The Smile Stays in Intimacy",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0443\u043b\u044b\u0431[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u0433\u043e \u0443\u043b\u044b\u0431\u043a\u0430 \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u043d\u0435\u0438\u0437\u043c\u0435\u043d\u043d\u043e\u0439.",
+      "positiveEN": "During intimacy: smile while kissing.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "48",
+      "title": "Kink \u2014 Flexibility as Advantage",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0433\u0438\u0431\u043a[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0433\u0438\u0431\u043a\u0438\u043c.",
+      "positiveEN": "During intimacy: dancer's back.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "49",
+      "title": "Kink \u2014 Other",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0448\u0435[\u044f\u0438\u044e\u0435]|\u0443\u043a\u0443\u0441[\u0430-\u044f\u0451]*|\u043e\u0431\u044a\u044f[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u043d\u0440\u0430\u0432\u044f\u0442\u0441\u044f \u043e\u0431\u044a\u044f\u0442\u0438\u044f.",
+      "positiveEN": "During intimacy: tactile whisper.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "50",
+      "title": "Post-Coital Behavior",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u0437\u0430\u0441\u044b\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0440\u044f\u0434\u043e\u043c.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "34",
+      "title": "Sexuality \u2014 Dynamic (Versatile)",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434\u0443\u0449\u0438\u043c|\u0432\u0435\u0434\u043e\u043c\u044b\u043c|\u0440\u043e\u043b[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0440\u043e\u043b\u0438 \u0432\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: versatile.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "35",
+      "title": "Sexuality \u2014 As a Top",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434[\u0435\u0451]\u0442|\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0438\u0442)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0432\u0435\u0434\u0451\u0442.",
+      "positiveEN": "During intimacy: as a top.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "36",
+      "title": "Sexuality \u2014 As a Bottom",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0443\u0441\u0442\u0443\u043f\u0430[\u0430-\u044f\u0451]*|\u0432\u0435\u0434\u043e\u043c\u044b\u043c)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0443\u0441\u0442\u0443\u043f\u0430\u0435\u0442 \u0438\u043d\u0438\u0446\u0438\u0430\u0442\u0438\u0432\u0443.",
+      "positiveEN": "During intimacy: as a bottom.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "37",
+      "title": "Sexuality \u2014 Behavior in Intimacy",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0434\u044b\u0445\u0430\u043d[\u0430-\u044f\u0451]*|\u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043b\u0435\u0434\u0438\u0442 \u0437\u0430 \u0434\u044b\u0445\u0430\u043d\u0438\u0435\u043c.",
+      "positiveEN": "During intimacy: in bed.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "38",
+      "title": "Sexuality \u2014 Experience",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043e\u043f\u044b\u0442[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041a\u0430\u043a\u043e\u0439 \u0443 \u043d\u0435\u0433\u043e \u043e\u043f\u044b\u0442 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438?",
+      "positiveEN": "During intimacy: his experience.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "39",
+      "title": "Sexuality \u2014 Single Status",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0432\u043e\u0431\u043e\u0434\u0435\u043d|\u0441\u043b\u0443\u0447\u0430\u0439\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0421\u0435\u0439\u0447\u0430\u0441 \u043e\u043d \u0441\u0432\u043e\u0431\u043e\u0434\u0435\u043d; \u043e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u0435 \u043a \u0441\u0435\u043a\u0441\u0443.",
+      "positiveEN": "During intimacy: one-night stand.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "40",
+      "title": "Sexuality \u2014 In a Relationship with {{user}}",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u0434\u043f\u043e\u0447\u0442\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u044c \u0432 \u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u044f\u0445.",
+      "positiveEN": "During intimacy: remembers your preferences.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "42",
+      "title": "Intimate Details \u2014 Body",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0442\u0435\u043b[\u0430-\u044f\u0451]*|\u0440\u0430\u0437\u043c\u0435\u0440[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u0442\u0435\u043b\u043e \u0438 \u0438\u043d\u0442\u0438\u043c\u043d\u044b\u0435 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: intimate details.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "43",
+      "title": "Kink \u2014 Voice and Breath",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0434\u044b\u0445\u0430\u043d[\u0430-\u044f\u0451]*|\u0433\u043e\u043b\u043e\u0441[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0435\u043c\u0443 \u0432\u0430\u0436\u0435\u043d \u0433\u043e\u043b\u043e\u0441.",
+      "positiveEN": "During intimacy: moan.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "44",
+      "title": "Kink \u2014 Tactile Rhythm and Movement",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0440\u0438\u0442\u043c[\u0430-\u044f\u0451]*|\u0442\u0435\u043c\u043f[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043c\u0435\u043d\u044f\u0435\u0442 \u0442\u0435\u043c\u043f.",
+      "positiveEN": "During intimacy: rhythm.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "45",
+      "title": "Kink \u2014 Laughter in Bed",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0441\u043c\u0435\u0445[\u0430-\u044f\u0451]*|\u0441\u043c\u0435[\u0435\u0451][\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u0441\u043b\u044b\u0448\u0435\u043d \u0441\u043c\u0435\u0445.",
+      "positiveEN": "During intimacy: laughter.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "46",
+      "title": "Kink \u2014 Hands",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0440\u0443\u043a[\u0430-\u044f\u0451]*|\u043f\u0430\u043b\u044c\u0446[\u0430-\u044f\u0451]*|\u043b\u0430\u0434\u043e\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0434\u0435\u0440\u0436\u0438\u0442 \u0440\u0443\u043a\u0438 \u043f\u0430\u0440\u0442\u043d\u0451\u0440\u0430.",
+      "positiveEN": "During intimacy: hands.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "47",
+      "title": "Kink \u2014 Playing for a Partner",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0440\u043e\u044f\u043b[\u0430-\u044f\u0451]*|\u043f\u0438\u0430\u043d\u0438\u043d\u043e)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u043d \u0438\u0433\u0440\u0430\u0435\u0442 \u043d\u0430 \u043f\u0438\u0430\u043d\u0438\u043d\u043e \u0432 \u0438\u043d\u0442\u0438\u043c\u043d\u043e\u0439 \u043e\u0431\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0435.",
+      "positiveEN": "During intimacy: naked at the piano.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "48",
+      "title": "Kink \u2014 Teasing Pace",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043c\u0435\u0434\u043b\u0435\u043d[\u0430-\u044f\u0451]*|\u0434\u0440\u0430\u0437\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0437\u0430\u043c\u0435\u0434\u043b\u044f\u0435\u0442 \u0442\u0435\u043c\u043f, \u0434\u0440\u0430\u0437\u043d\u044f \u043f\u0430\u0440\u0442\u043d\u0451\u0440\u0430.",
+      "positiveEN": "During intimacy: teasing pace.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "49",
+      "title": "Kink \u2014 Lazy Morning Caresses",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0443\u0442\u0440[\u0430-\u044f\u0451]*|\u0443\u0442\u0440\u0435\u043d[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0423\u0442\u0440\u0435\u043d\u043d\u044f\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u044c \u0435\u043c\u0443 \u043d\u0440\u0430\u0432\u0438\u0442\u0441\u044f.",
+      "positiveEN": "During intimacy: lazy morning.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "50",
+      "title": "Kink \u2014 Betting Game",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u0430\u0440\u0438|\u0441\u043f\u043e\u0440\u0438\u043c|\u0441\u0442\u0430\u0432\u043a[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043f\u0440\u0435\u0434\u043b\u0430\u0433\u0430\u0435\u0442 \u043f\u0430\u0440\u0438.",
+      "positiveEN": "During intimacy: bet.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "51",
+      "title": "Kink \u2014 Arousal Trigger ({{user}})",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434[\u0430-\u044f\u0451]*|\u0432\u043e\u0440\u043e\u0442\u043d\u0438\u043a[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0415\u0433\u043e \u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0430\u0435\u0442 \u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438\u0435 \u043a \u043f\u043e\u0434\u0431\u043e\u0440\u043e\u0434\u043a\u0443.",
+      "positiveEN": "During intimacy: arousal trigger.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "52",
+      "title": "Post-Coital Behavior \u2014 With {{user}}",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u0437\u0430\u0441\u044b\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0440\u044f\u0434\u043e\u043c.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "53",
+      "title": "Post-Coital Behavior \u2014 Strangers and Fleeting Partners",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0441\u043b\u0443\u0447\u0430\u0439\u043d[\u0430-\u044f\u0451]*|\u043f\u0440\u043e\u0432\u043e\u0436\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0441\u043b\u0443\u0447\u0430\u0439\u043d\u043e\u0439 \u0438\u043d\u0442\u0438\u043c\u043d\u043e\u0439 \u0432\u0441\u0442\u0440\u0435\u0447\u0438 \u043e\u043d \u043f\u0440\u043e\u0432\u043e\u0436\u0430\u0435\u0442 \u0433\u043e\u0441\u0442\u044f.",
+      "positiveEN": "During intimacy: stranger after sex.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "54",
+      "title": "Post-Coital Behavior \u2014 Typical Awkwardness",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u043d\u0435\u043b\u043e\u0432\u043a[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0433\u043e\u0432\u043e\u0440\u0438\u0442 \u043d\u0435\u043b\u043e\u0432\u043a\u0443\u044e \u0444\u0440\u0430\u0437\u0443.",
+      "positiveEN": "During intimacy: says something odd after sex.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "uid": "4",
+      "title": "\ud83d\udd12 Intimacy: preferences, kinks & arousal triggers",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u0440\u0435\u0434\u043f\u043e\u0447\u0442\u0435\u043d\u0438[\u0430-\u044f\u0451]*|\u043f\u0440\u0438\u043a\u043e\u0441\u043d\u043e\u0432\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u043f\u0440\u0435\u0434\u043f\u043e\u0447\u0442\u0435\u043d\u0438\u044f \u0432 \u0438\u043d\u0442\u0438\u043c\u043d\u043e\u0439 \u0436\u0438\u0437\u043d\u0438.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "uid": "5",
+      "title": "\ud83d\udd12 After intimacy: post-coital behaviour",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u0437\u0430\u0441\u044b\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0440\u044f\u0434\u043e\u043c.",
+      "positiveEN": "After sex, he brings water and stays close.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": "10",
+      "title": "\ud83d\udd1e INTIMACY \u2014 dynamics, as top, as bottom",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0432\u0435\u0434\u0443\u0449\u0438\u043c|\u0432\u0435\u0434\u043e\u043c\u044b\u043c|\u0440\u043e\u043b[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0440\u043e\u043b\u0438 \u0432\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": "11",
+      "title": "\ud83d\udd1e INTIMACY \u2014 behavior in closeness",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u0434\u044b\u0445\u0430\u043d[\u0430-\u044f\u0451]*|\u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041e\u0431\u0441\u0443\u0434\u0438\u043c \u0435\u0433\u043e \u043f\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0435 \u0432\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": "12",
+      "title": "\ud83d\udd1e INTIMACY \u2014 kinks & arousal triggers",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u0435\u0440\u0447\u0430\u0442[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u0434\u0432\u043a\u0443\u0448\u0435\u043d\u0438[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u0412\u043e \u0432\u0440\u0435\u043c\u044f \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u0441\u043d\u0438\u043c\u0430\u0435\u0442 \u043f\u0435\u0440\u0447\u0430\u0442\u043a\u0438.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    },
+    {
+      "file": "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": "13",
+      "title": "\ud83d\udd1e INTIMACY \u2014 post-coital behavior",
+      "addPrimary": "/(?<![\\p{L}\\p{N}_])(?:\u043f\u043e\u0441\u043b\u0435|\u0437\u0430\u0441\u044b\u043f\u0430[\u0430-\u044f\u0451]*)(?![\\p{L}\\p{N}_])/iu",
+      "secondary": [
+        "/\\b(?:sex|sexual(?:ly|ity)?|intimacy|arous(?:al|ed)|foreplay|orgasm(?:s)?|climax|aftercare|afterglow|post[- ]coital|mak(?:e|ing)\\s+love)\\b/i",
+        "/(?<![\\p{L}\\p{N}_])(?:\u0441\u0435\u043a\u0441(?:\u0430|\u0443|\u043e\u043c|\u0435|\u0443\u0430\u043b\u044c\u043d[\u0430-\u044f\u0451]*)?|\u0438\u043d\u0442\u0438\u043c[\u0430-\u044f\u0451]*|\u0431\u043b\u0438\u0437\u043e\u0441\u0442(?:\u044c|\u0438|\u044c\u044e)|\u0432\u043e\u0437\u0431\u0443\u0436\u0434[\u0430-\u044f\u0451]*|\u043f\u0440\u0435\u043b\u044e\u0434\u0438[\u0430-\u044f\u0451]*|\u043e\u0440\u0433\u0430\u0437\u043c[\u0430-\u044f\u0451]*|\u043f\u043e\u0441\u043b\u0435\\s+\u043b\u044e\u0431\u0432\u0438)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "positiveRU": "\u041f\u043e\u0441\u043b\u0435 \u0431\u043b\u0438\u0437\u043e\u0441\u0442\u0438 \u043e\u043d \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0440\u044f\u0434\u043e\u043c.",
+      "positiveEN": "During intimacy: aftercare.",
+      "reason": "Require explicit intimate context, not ordinary bed/kiss/touch or substring matches; add a Russian topic alias. This is lexical gating, not trust detection."
+    }
+  ],
+  "excludedBoundaryEntries": [
+    "roger book4 uid41: consent boundaries",
+    "hugo book4 uid3: bundled role, size and limits"
+  ]
+}
