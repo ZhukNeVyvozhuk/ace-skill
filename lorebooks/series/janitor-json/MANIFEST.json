@@ -1,0 +1,116 @@
+{
+  "books": [
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "source": "pass2/claude/Claude_Niel_1_Core_Persona-3.json",
+      "entries": 41
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "source": "pass2/claude/Claude_Niel_2_History_and_Cast-3.json",
+      "entries": 22
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "source": "pass2/claude/Claude_Niel_3_World_Places_and_Secrets-3.json",
+      "entries": 15
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "source": "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "entries": 14
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "source": "pass2/hugo/TEST2_hugo_lorebook_1_character.json",
+      "entries": 62
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "source": "pass2/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "entries": 13
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "source": "pass2/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json",
+      "entries": 14
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "source": "pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "entries": 7
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "source": "pass2/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "entries": 19
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "source": "pass2/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "entries": 54
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "source": "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "entries": 28
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "source": "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "entries": 59
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "source": "pass2/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "entries": 24
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "source": "pass2/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "entries": 63
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "source": "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "entries": 45
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "source": "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "entries": 65
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "source": "pass2/roger/Roger_LB1_Identity_Appearance_Origins.json",
+      "entries": 16
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "source": "pass2/roger/Roger_LB2_Personality_Psychology_Trust.json",
+      "entries": 53
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "source": "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "entries": 23
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "source": "pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "entries": 55
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "source": "source/shared/cabaret-shared-v5.st.json",
+      "entries": 60
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "source": "source/shared/france-1950s-v4.st.json",
+      "entries": 84
+    }
+  ],
+  "expectedPersonalBooks": 20,
+  "expectedSharedBooks": 2
+}
