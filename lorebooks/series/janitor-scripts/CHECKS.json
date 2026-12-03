@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "sourceEntryInstancesChecked": 1410,
+  "scriptExecutions": 185,
+  "scenarioFixtures": 180,
+  "scope": "Local Node VM with the user-provided context shape; full-record preservation except two mapped splits; exact last-message output checks; no live Janitor or size-limit certification."
+}
