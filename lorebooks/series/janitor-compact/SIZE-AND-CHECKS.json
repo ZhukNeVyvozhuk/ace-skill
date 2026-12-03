@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "equivalentExecutions": 396,
+  "liveLimitUnknown": true,
+  "books": [
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3",
+      "entries": 41,
+      "oldJsonBytes": 174116,
+      "jsonBytes": 67574,
+      "pasteCodeBytes": 64611
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3",
+      "entries": 22,
+      "oldJsonBytes": 98995,
+      "jsonBytes": 39504,
+      "pasteCodeBytes": 38113
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3",
+      "entries": 15,
+      "oldJsonBytes": 49546,
+      "jsonBytes": 18372,
+      "pasteCodeBytes": 17477
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3",
+      "entries": 14,
+      "oldJsonBytes": 76180,
+      "jsonBytes": 32228,
+      "pasteCodeBytes": 30956
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character",
+      "entries": 62,
+      "oldJsonBytes": 201875,
+      "jsonBytes": 82253,
+      "pasteCodeBytes": 78007
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family",
+      "entries": 13,
+      "oldJsonBytes": 52989,
+      "jsonBytes": 23626,
+      "pasteCodeBytes": 22570
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast",
+      "entries": 14,
+      "oldJsonBytes": 57141,
+      "jsonBytes": 25393,
+      "pasteCodeBytes": 24302
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy",
+      "entries": 7,
+      "oldJsonBytes": 53414,
+      "jsonBytes": 25848,
+      "pasteCodeBytes": 24917
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1",
+      "entries": 19,
+      "oldJsonBytes": 79798,
+      "jsonBytes": 34783,
+      "pasteCodeBytes": 33268
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1",
+      "entries": 54,
+      "oldJsonBytes": 174431,
+      "jsonBytes": 70662,
+      "pasteCodeBytes": 66883
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1",
+      "entries": 28,
+      "oldJsonBytes": 83225,
+      "jsonBytes": 33782,
+      "pasteCodeBytes": 31797
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1",
+      "entries": 59,
+      "oldJsonBytes": 193470,
+      "jsonBytes": 76824,
+      "pasteCodeBytes": 72198
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2",
+      "entries": 24,
+      "oldJsonBytes": 89204,
+      "jsonBytes": 37777,
+      "pasteCodeBytes": 35915
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2",
+      "entries": 63,
+      "oldJsonBytes": 191700,
+      "jsonBytes": 76310,
+      "pasteCodeBytes": 72155
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2",
+      "entries": 45,
+      "oldJsonBytes": 140273,
+      "jsonBytes": 56774,
+      "pasteCodeBytes": 53653
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2",
+      "entries": 65,
+      "oldJsonBytes": 210706,
+      "jsonBytes": 83813,
+      "pasteCodeBytes": 79047
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins",
+      "entries": 16,
+      "oldJsonBytes": 66008,
+      "jsonBytes": 28972,
+      "pasteCodeBytes": 27712
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust",
+      "entries": 53,
+      "oldJsonBytes": 148048,
+      "jsonBytes": 58033,
+      "pasteCodeBytes": 54565
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts",
+      "entries": 23,
+      "oldJsonBytes": 68629,
+      "jsonBytes": 28260,
+      "pasteCodeBytes": 26538
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance",
+      "entries": 55,
+      "oldJsonBytes": 177906,
+      "jsonBytes": 70636,
+      "pasteCodeBytes": 65970
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st",
+      "entries": 60,
+      "oldJsonBytes": 265069,
+      "jsonBytes": 113698,
+      "pasteCodeBytes": 108855
+    },
+    {
+      "file": "shared/france-1950s-v4.st",
+      "entries": 84,
+      "oldJsonBytes": 509112,
+      "jsonBytes": 227873,
+      "pasteCodeBytes": 222177
+    }
+  ]
+}
