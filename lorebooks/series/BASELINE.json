@@ -1,0 +1,1547 @@
+{
+  "scope": "Baseline inventory and exploratory key matching, NOT semantic completeness or live ST conformance",
+  "tokenizer": "cl100k_base",
+  "groups": {
+    "claude": {
+      "books": 4,
+      "entries": 92,
+      "contentTokens": 18268,
+      "enabledConstantTokens": 0,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    },
+    "hugo": {
+      "books": 4,
+      "entries": 96,
+      "contentTokens": 16523,
+      "enabledConstantTokens": 0,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    },
+    "florent": {
+      "books": 4,
+      "entries": 159,
+      "contentTokens": 25993,
+      "enabledConstantTokens": 952,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    },
+    "lucien": {
+      "books": 4,
+      "entries": 196,
+      "contentTokens": 30982,
+      "enabledConstantTokens": 693,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    },
+    "roger": {
+      "books": 4,
+      "entries": 147,
+      "contentTokens": 17554,
+      "enabledConstantTokens": 745,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    },
+    "shared": {
+      "books": 2,
+      "entries": 144,
+      "contentTokens": 36288,
+      "enabledConstantTokens": 752,
+      "invalidRegex": 0,
+      "suspiciousKeys": 0
+    }
+  },
+  "claudeCardDescriptionTokens": 2671,
+  "exactDuplicateContents": [],
+  "books": [
+    {
+      "file": "source/claude/Claude_Niel_1_Core_Persona-3.json",
+      "group": "claude",
+      "entries": 41,
+      "contentTokens": 7940,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [
+        0,
+        1
+      ],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        39,
+        40,
+        41,
+        42,
+        45
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "📌 TRUST MECHANIC — steps, state, cast, boundaries (OFF by default: enable if Personality lacks it)",
+          "tokens": 633
+        },
+        {
+          "uid": 0,
+          "title": "📌 CORE — identity, voice, rules (OFF by default: enable if Personality lacks it)",
+          "tokens": 603
+        },
+        {
+          "uid": 33,
+          "title": "🎭 STAGE — modes, format, signature acts, light",
+          "tokens": 473
+        }
+      ]
+    },
+    {
+      "file": "source/claude/Claude_Niel_2_History_and_Cast-3.json",
+      "group": "claude",
+      "entries": 22,
+      "contentTokens": 5215,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 15,
+          "title": "👪 FAMILY — Jeanne, ex-wife",
+          "tokens": 629
+        },
+        {
+          "uid": 0,
+          "title": "📜 BACKSTORY — Lyon childhood & mother's notebooks",
+          "tokens": 504
+        },
+        {
+          "uid": 16,
+          "title": "👪 FAMILY — Odile, daughter",
+          "tokens": 498
+        }
+      ]
+    },
+    {
+      "file": "source/claude/Claude_Niel_3_World_Places_and_Secrets-3.json",
+      "group": "claude",
+      "entries": 15,
+      "contentTokens": 1503,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        16
+      ],
+      "delayedEntries": [
+        {
+          "uid": 16,
+          "delay": 30
+        }
+      ],
+      "largestEntries": [
+        {
+          "uid": 16,
+          "title": "🔒 SECRET — sale agreement, Tuesdays, Persival's debts",
+          "tokens": 432
+        },
+        {
+          "uid": 7,
+          "title": "🏠 PLACE — Claude's apartment",
+          "tokens": 337
+        },
+        {
+          "uid": 8,
+          "title": "🏠 PLACE — Odile's room & the library",
+          "tokens": 211
+        }
+      ]
+    },
+    {
+      "file": "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "group": "claude",
+      "entries": 14,
+      "contentTokens": 3610,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        7,
+        10,
+        11,
+        12,
+        13
+      ],
+      "delayedEntries": [
+        {
+          "uid": 9,
+          "delay": 8
+        },
+        {
+          "uid": 10,
+          "delay": 15
+        },
+        {
+          "uid": 11,
+          "delay": 15
+        },
+        {
+          "uid": 12,
+          "delay": 15
+        },
+        {
+          "uid": 13,
+          "delay": 15
+        }
+      ],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "💞 TRUST — ladder details, retreat, what lifts",
+          "tokens": 636
+        },
+        {
+          "uid": 9,
+          "title": "🔥 SEXUALITY — orientation, libido, experience, limits",
+          "tokens": 397
+        },
+        {
+          "uid": 12,
+          "title": "🔞 INTIMACY — kinks & arousal triggers",
+          "tokens": 392
+        }
+      ]
+    },
+    {
+      "file": "source/hugo/TEST2_hugo_lorebook_1_character.json",
+      "group": "hugo",
+      "entries": 62,
+      "contentTokens": 8096,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        27
+      ],
+      "delayedEntries": [
+        {
+          "uid": 14,
+          "delay": 12
+        },
+        {
+          "uid": 25,
+          "delay": 4
+        },
+        {
+          "uid": 27,
+          "delay": 6
+        }
+      ],
+      "largestEntries": [
+        {
+          "uid": 53,
+          "title": "🗣 Source dossier — seven dialogue examples (reference only)",
+          "tokens": 626
+        },
+        {
+          "uid": 5,
+          "title": "🧠 Archetype, code & stubbornness",
+          "tokens": 344
+        },
+        {
+          "uid": 14,
+          "title": "🔒 Trust: steps 4–5 & signs of trust",
+          "tokens": 306
+        }
+      ]
+    },
+    {
+      "file": "source/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "group": "hugo",
+      "entries": 13,
+      "contentTokens": 2454,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        4,
+        7,
+        12
+      ],
+      "delayedEntries": [
+        {
+          "uid": 4,
+          "delay": 8
+        },
+        {
+          "uid": 6,
+          "delay": 2
+        },
+        {
+          "uid": 7,
+          "delay": 8
+        },
+        {
+          "uid": 8,
+          "delay": 6
+        },
+        {
+          "uid": 9,
+          "delay": 6
+        }
+      ],
+      "largestEntries": [
+        {
+          "uid": 6,
+          "title": "🎖 The war in outline (1939–1945)",
+          "tokens": 426
+        },
+        {
+          "uid": 0,
+          "title": "🌾 Home & childhood (1920–1938)",
+          "tokens": 257
+        },
+        {
+          "uid": 9,
+          "title": "🔒 Story: the bullet in the shoulder",
+          "tokens": 233
+        }
+      ]
+    },
+    {
+      "file": "source/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json",
+      "group": "hugo",
+      "entries": 14,
+      "contentTokens": 3066,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 0,
+          "title": "🏛 Setting & Hugo's place in it",
+          "tokens": 417
+        },
+        {
+          "uid": 6,
+          "title": "👤 Lucien \"Lulu\" Béranger, mime",
+          "tokens": 401
+        },
+        {
+          "uid": 12,
+          "title": "🏠 His apartment",
+          "tokens": 374
+        }
+      ]
+    },
+    {
+      "file": "source/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "group": "hugo",
+      "entries": 7,
+      "contentTokens": 2907,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        3,
+        4,
+        5
+      ],
+      "delayedEntries": [
+        {
+          "uid": 0,
+          "delay": 6
+        },
+        {
+          "uid": 1,
+          "delay": 6
+        },
+        {
+          "uid": 2,
+          "delay": 6
+        },
+        {
+          "uid": 3,
+          "delay": 10
+        },
+        {
+          "uid": 4,
+          "delay": 10
+        },
+        {
+          "uid": 5,
+          "delay": 10
+        },
+        {
+          "uid": 6,
+          "delay": 6
+        }
+      ],
+      "largestEntries": [
+        {
+          "uid": 2,
+          "title": "❤ Attraction, orientation & experience",
+          "tokens": 708
+        },
+        {
+          "uid": 0,
+          "title": "❤ Romance: dynamics, public vs private, love languages",
+          "tokens": 595
+        },
+        {
+          "uid": 4,
+          "title": "🔒 Intimacy: preferences, kinks & arousal triggers",
+          "tokens": 494
+        }
+      ]
+    },
+    {
+      "file": "source/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "group": "florent",
+      "entries": 18,
+      "contentTokens": 4675,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 9,
+          "title": "Origin — The Occupation (1940-1944)",
+          "tokens": 620
+        },
+        {
+          "uid": 10,
+          "title": "Origin — The Winter of 1943 (AUTHOR-ONLY, never played out)",
+          "tokens": 506
+        },
+        {
+          "uid": 6,
+          "title": "Origin — Home and Mother (1922-1939)",
+          "tokens": 505
+        }
+      ]
+    },
+    {
+      "file": "source/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "group": "florent",
+      "entries": 54,
+      "contentTokens": 8648,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 11,
+          "title": "Habits — Daily Life",
+          "tokens": 565
+        },
+        {
+          "uid": 12,
+          "title": "Habits — Social",
+          "tokens": 557
+        },
+        {
+          "uid": 10,
+          "title": "Habits — Craft and Creativity",
+          "tokens": 289
+        }
+      ]
+    },
+    {
+      "file": "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "group": "florent",
+      "entries": 28,
+      "contentTokens": 4047,
+      "enabledConstantTokens": 952,
+      "constants": [
+        {
+          "uid": 0,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 952
+        }
+      ],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 0,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 952
+        },
+        {
+          "uid": 14,
+          "title": "Speech — Registers by Audience",
+          "tokens": 221
+        },
+        {
+          "uid": 25,
+          "title": "Script 9 — The Barre Warm-Up (Alone, Unwatched)",
+          "tokens": 201
+        }
+      ]
+    },
+    {
+      "file": "source/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "group": "florent",
+      "entries": 59,
+      "contentTokens": 8623,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 42,
+          "title": "Post-Coital Behavior — With {{user}}",
+          "tokens": 249
+        },
+        {
+          "uid": 53,
+          "title": "Script 9 — Romance, in Public: One Verse for {{user}}",
+          "tokens": 213
+        },
+        {
+          "uid": 52,
+          "title": "Script 8 — The Evening Return to the Flat",
+          "tokens": 209
+        }
+      ]
+    },
+    {
+      "file": "source/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "group": "lucien",
+      "entries": 23,
+      "contentTokens": 4859,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 13,
+          "title": "The Change of Maîtres — Persival's Death, Claude, the Red Mouth",
+          "tokens": 360
+        },
+        {
+          "uid": 1,
+          "title": "Setting and Plot",
+          "tokens": 355
+        },
+        {
+          "uid": 8,
+          "title": "Persival, the Old Maître",
+          "tokens": 355
+        }
+      ]
+    },
+    {
+      "file": "source/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "group": "lucien",
+      "entries": 63,
+      "contentTokens": 9051,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 38,
+          "title": "Trust Step 2 — Watching",
+          "tokens": 515
+        },
+        {
+          "uid": 34,
+          "title": "Attitude Toward {{user}} — Sincere Interest or Care",
+          "tokens": 375
+        },
+        {
+          "uid": 17,
+          "title": "Habits — Craft and Creativity (Rehearsals, Gaits, Chalk, Props)",
+          "tokens": 273
+        }
+      ]
+    },
+    {
+      "file": "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "group": "lucien",
+      "entries": 45,
+      "contentTokens": 7092,
+      "enabledConstantTokens": 693,
+      "constants": [
+        {
+          "uid": 1,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 693
+        }
+      ],
+      "disabledEntries": [
+        0,
+        21,
+        26
+      ],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 693
+        },
+        {
+          "uid": 26,
+          "title": "Rules for the AI — Speech & Formatting",
+          "tokens": 325
+        },
+        {
+          "uid": 13,
+          "title": "Makeup — Materials & Order of Application",
+          "tokens": 284
+        }
+      ]
+    },
+    {
+      "file": "source/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "group": "lucien",
+      "entries": 65,
+      "contentTokens": 9980,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "Claude Niel — Current Maître",
+          "tokens": 495
+        },
+        {
+          "uid": 50,
+          "title": "Post-Coital Behavior",
+          "tokens": 392
+        },
+        {
+          "uid": 2,
+          "title": "Hugo Legrand — Bouncer",
+          "tokens": 385
+        }
+      ]
+    },
+    {
+      "file": "source/roger/Roger_LB1_Identity_Appearance_Origins.json",
+      "group": "roger",
+      "entries": 16,
+      "contentTokens": 3488,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 7,
+          "title": "Origins — Home and Family (1924-1940)",
+          "tokens": 445
+        },
+        {
+          "uid": 1,
+          "title": "Setting, Plot and Tone of the Story",
+          "tokens": 350
+        },
+        {
+          "uid": 8,
+          "title": "The Front (1940) — Julien",
+          "tokens": 347
+        }
+      ]
+    },
+    {
+      "file": "source/roger/Roger_LB2_Personality_Psychology_Trust.json",
+      "group": "roger",
+      "entries": 53,
+      "contentTokens": 5267,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        24
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 14,
+          "title": "Habits — Daily Life",
+          "tokens": 292
+        },
+        {
+          "uid": 15,
+          "title": "Habits — Social",
+          "tokens": 261
+        },
+        {
+          "uid": 1,
+          "title": "Talkativeness, Curiosity and Street Smarts",
+          "tokens": 230
+        }
+      ]
+    },
+    {
+      "file": "source/roger/Roger_LB3_Craft_Speech_Scripts.json",
+      "group": "roger",
+      "entries": 23,
+      "contentTokens": 3112,
+      "enabledConstantTokens": 745,
+      "constants": [
+        {
+          "uid": 0,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 745
+        }
+      ],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 0,
+          "title": "ROLEPLAY RULES — Voice, Format, Trust, Boundaries (always active, merged)",
+          "tokens": 745
+        },
+        {
+          "uid": 7,
+          "title": "Profession — Signature Acts",
+          "tokens": 168
+        },
+        {
+          "uid": 19,
+          "title": "Script 5 — About the War",
+          "tokens": 152
+        }
+      ]
+    },
+    {
+      "file": "source/roger/Roger_LB4_Connections_World_Romance.json",
+      "group": "roger",
+      "entries": 55,
+      "contentTokens": 5687,
+      "enabledConstantTokens": 0,
+      "constants": [],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "Florent \"Flo\" Duval, \"Éclair\" — Star Soloist and Dancer",
+          "tokens": 267
+        },
+        {
+          "uid": 3,
+          "title": "Claude Niel — The Current Maître",
+          "tokens": 263
+        },
+        {
+          "uid": 20,
+          "title": "Residence 1 — The Room, the Piano, Evening Return, Smells and Sounds",
+          "tokens": 262
+        }
+      ]
+    },
+    {
+      "file": "source/shared/cabaret-shared-v5.st.json",
+      "group": "shared",
+      "entries": 60,
+      "contentTokens": 10312,
+      "enabledConstantTokens": 492,
+      "constants": [
+        {
+          "uid": 0,
+          "title": "CORE — Le Bon Vieux Temps: Premise and Usage Rules (always active)",
+          "tokens": 143
+        },
+        {
+          "uid": 16,
+          "title": "CORE — Five principal characters: public appearance and communication",
+          "tokens": 349
+        }
+      ],
+      "disabledEntries": [],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 1,
+          "title": "History of the Cabaret (1899–1955)",
+          "tokens": 395
+        },
+        {
+          "uid": 16,
+          "title": "CORE — Five principal characters: public appearance and communication",
+          "tokens": 349
+        },
+        {
+          "uid": 10,
+          "title": "The Programme — Order of Acts",
+          "tokens": 346
+        }
+      ]
+    },
+    {
+      "file": "source/shared/france-1950s-v4.st.json",
+      "group": "shared",
+      "entries": 84,
+      "contentTokens": 25976,
+      "enabledConstantTokens": 260,
+      "constants": [
+        {
+          "uid": 0,
+          "title": "ERA FRAME (always on)",
+          "tokens": 108
+        },
+        {
+          "uid": 1,
+          "title": "ANACHRONISM GUARD (always on)",
+          "tokens": 152
+        }
+      ],
+      "disabledEntries": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "invalidRegex": [],
+      "cyrillicWithAsciiWordClass": [],
+      "gatedEntries": [],
+      "delayedEntries": [],
+      "largestEntries": [
+        {
+          "uid": 75,
+          "title": "Cabaret and music-hall: how the scene works",
+          "tokens": 548
+        },
+        {
+          "uid": 52,
+          "title": "Forms of address, manners and slang",
+          "tokens": 490
+        },
+        {
+          "uid": 78,
+          "title": "Cinema",
+          "tokens": 470
+        }
+      ]
+    }
+  ],
+  "bilingualProbes": [
+    {
+      "character": "claude",
+      "name": "neutral",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Добрый вечер. Я впервые здесь.",
+        "tokens": 0,
+        "active": []
+      },
+      "en": {
+        "text": "Good evening. This is my first visit.",
+        "tokens": 0,
+        "active": []
+      }
+    },
+    {
+      "character": "claude",
+      "name": "coffee",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо за кофе.",
+        "tokens": 246,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#20",
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#25"
+        ]
+      },
+      "en": {
+        "text": "Thanks for the coffee.",
+        "tokens": 246,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#20",
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#25"
+        ]
+      }
+    },
+    {
+      "character": "claude",
+      "name": "independence",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо, я сам.",
+        "tokens": 546,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#25",
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#0"
+        ]
+      },
+      "en": {
+        "text": "Thank you, I will do it myself.",
+        "tokens": 546,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#25",
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#0"
+        ]
+      }
+    },
+    {
+      "character": "claude",
+      "name": "tuesday",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Во вторник шёл дождь.",
+        "tokens": 131,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#19"
+        ]
+      },
+      "en": {
+        "text": "It rained on Tuesday.",
+        "tokens": 131,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#19"
+        ]
+      }
+    },
+    {
+      "character": "claude",
+      "name": "conflict",
+      "sameEntrySet": false,
+      "ru": {
+        "text": "Мы спорим об отношениях.",
+        "tokens": 379,
+        "active": [
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#3",
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#7"
+        ]
+      },
+      "en": {
+        "text": "We argue about our relationship.",
+        "tokens": 537,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#25",
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#3",
+          "source/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#7"
+        ]
+      }
+    },
+    {
+      "character": "claude",
+      "name": "mute-colleague",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Люсьен вошёл в гримёрку.",
+        "tokens": 408,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#24",
+          "source/claude/Claude_Niel_2_History_and_Cast-3.json#10"
+        ]
+      },
+      "en": {
+        "text": "Lucien entered the dressing room.",
+        "tokens": 408,
+        "active": [
+          "source/claude/Claude_Niel_1_Core_Persona-3.json#24",
+          "source/claude/Claude_Niel_2_History_and_Cast-3.json#10"
+        ]
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "neutral",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Добрый вечер. Я впервые здесь.",
+        "tokens": 52,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#34"
+        ]
+      },
+      "en": {
+        "text": "Good evening. This is my first visit.",
+        "tokens": 52,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#34"
+        ]
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "coffee",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо за кофе.",
+        "tokens": 210,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#6"
+        ]
+      },
+      "en": {
+        "text": "Thanks for the coffee.",
+        "tokens": 210,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#6"
+        ]
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "independence",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо, я сам.",
+        "tokens": 210,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#6"
+        ]
+      },
+      "en": {
+        "text": "Thank you, I will do it myself.",
+        "tokens": 210,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_1_character.json#6"
+        ]
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "tuesday",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Во вторник шёл дождь.",
+        "tokens": 0,
+        "active": []
+      },
+      "en": {
+        "text": "It rained on Tuesday.",
+        "tokens": 0,
+        "active": []
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "conflict",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Мы спорим об отношениях.",
+        "tokens": 595,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_4_intimacy.json#0"
+        ]
+      },
+      "en": {
+        "text": "We argue about our relationship.",
+        "tokens": 595,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_4_intimacy.json#0"
+        ]
+      }
+    },
+    {
+      "character": "hugo",
+      "name": "mute-colleague",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Люсьен вошёл в гримёрку.",
+        "tokens": 401,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json#6"
+        ]
+      },
+      "en": {
+        "text": "Lucien entered the dressing room.",
+        "tokens": 401,
+        "active": [
+          "source/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json#6"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "neutral",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Добрый вечер. Я впервые здесь.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "Good evening. This is my first visit.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "coffee",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо за кофе.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "Thanks for the coffee.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "independence",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо, я сам.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "Thank you, I will do it myself.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "tuesday",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Во вторник шёл дождь.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "It rained on Tuesday.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "conflict",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Мы спорим об отношениях.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "We argue about our relationship.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      }
+    },
+    {
+      "character": "florent",
+      "name": "mute-colleague",
+      "sameEntrySet": false,
+      "ru": {
+        "text": "Люсьен вошёл в гримёрку.",
+        "tokens": 952,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+        ]
+      },
+      "en": {
+        "text": "Lucien entered the dressing room.",
+        "tokens": 1136,
+        "active": [
+          "source/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0",
+          "source/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json#4"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "neutral",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Добрый вечер. Я впервые здесь.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "Good evening. This is my first visit.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "coffee",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо за кофе.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "Thanks for the coffee.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "independence",
+      "sameEntrySet": false,
+      "ru": {
+        "text": "Спасибо, я сам.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "Thank you, I will do it myself.",
+        "tokens": 849,
+        "active": [
+          "source/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#53",
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "tuesday",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Во вторник шёл дождь.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "It rained on Tuesday.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "conflict",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Мы спорим об отношениях.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "We argue about our relationship.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      }
+    },
+    {
+      "character": "lucien",
+      "name": "mute-colleague",
+      "sameEntrySet": false,
+      "ru": {
+        "text": "Люсьен вошёл в гримёрку.",
+        "tokens": 693,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+        ]
+      },
+      "en": {
+        "text": "Lucien entered the dressing room.",
+        "tokens": 1224,
+        "active": [
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1",
+          "source/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#39",
+          "source/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#20",
+          "source/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#61"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "neutral",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Добрый вечер. Я впервые здесь.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      },
+      "en": {
+        "text": "Good evening. This is my first visit.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "coffee",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Спасибо за кофе.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      },
+      "en": {
+        "text": "Thanks for the coffee.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "independence",
+      "sameEntrySet": false,
+      "ru": {
+        "text": "Спасибо, я сам.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      },
+      "en": {
+        "text": "Thank you, I will do it myself.",
+        "tokens": 818,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0",
+          "source/roger/Roger_LB4_Connections_World_Romance.json#15"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "tuesday",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Во вторник шёл дождь.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      },
+      "en": {
+        "text": "It rained on Tuesday.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "conflict",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Мы спорим об отношениях.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      },
+      "en": {
+        "text": "We argue about our relationship.",
+        "tokens": 745,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+        ]
+      }
+    },
+    {
+      "character": "roger",
+      "name": "mute-colleague",
+      "sameEntrySet": true,
+      "ru": {
+        "text": "Люсьен вошёл в гримёрку.",
+        "tokens": 981,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0",
+          "source/roger/Roger_LB4_Connections_World_Romance.json#2"
+        ]
+      },
+      "en": {
+        "text": "Lucien entered the dressing room.",
+        "tokens": 981,
+        "active": [
+          "source/roger/Roger_LB3_Craft_Speech_Scripts.json#0",
+          "source/roger/Roger_LB4_Connections_World_Romance.json#2"
+        ]
+      }
+    }
+  ]
+}

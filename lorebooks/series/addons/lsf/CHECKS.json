@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "sourceSha256": "21c6bea89e2d6fa5c4740fe2a7df5d1a18f64e69c6d1660da2c2d3cbf9b1337e",
+  "contentStringsPreserved": 9,
+  "sourceEntries": 9,
+  "outputEntries": 9,
+  "fixtures": 24,
+  "vmExecutions": 28,
+  "changes": [
+    {
+      "uid": 0,
+      "change": "Add bounded Russian signing/deaf-context forms to format entry"
+    },
+    {
+      "uid": 1,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    },
+    {
+      "uid": 2,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    },
+    {
+      "uid": 4,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    },
+    {
+      "uid": 5,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    },
+    {
+      "uid": 6,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    },
+    {
+      "uid": 8,
+      "change": "Require signing/deaf-context marker as secondary group; primary topics retained"
+    }
+  ],
+  "metadataChange": "Removed nine empty optional automationId fields; added book name",
+  "limitations": "Local initial-scan checks; no live Janitor runtime or historical/linguistic fact certification",
+  "entryHashes": [
+    {
+      "uid": 0,
+      "sha256": "9a16ccca724ad42e2a53cabdcdde7580421448c57dc77beaff3e6dc151e6fee7"
+    },
+    {
+      "uid": 1,
+      "sha256": "5fbe4b2e8b891255995c504ff320c0b755a10cef394ec09026d864d59be2ad9c"
+    },
+    {
+      "uid": 2,
+      "sha256": "fafca68eba17f1df5ad8b4d2f365722185f7cb88dae78e3c2b70680f95f347f0"
+    },
+    {
+      "uid": 3,
+      "sha256": "90feb4b7e9631aaf434a6b2625a8cea2d5549568a0de14671a9bccedc6ee0165"
+    },
+    {
+      "uid": 4,
+      "sha256": "9bfe497c995bba6e025487459d9d79bbb7e0b228ea49bb5a6ba3c061ba720cfe"
+    },
+    {
+      "uid": 5,
+      "sha256": "adc0a846193edff25b2bf15b4634d1e8430bc2f2b19180e8b53f7ff03329fca8"
+    },
+    {
+      "uid": 6,
+      "sha256": "428e7f2807b94b195e59d5bd71d026bc77b22afc0301e43093f528dbab11420b"
+    },
+    {
+      "uid": 7,
+      "sha256": "e1107db7b8d91df9fcfa9d4db165e6c43efa18640b0a5f4c59d1daf2d2f8ab2f"
+    },
+    {
+      "uid": 8,
+      "sha256": "d67a004f4ba7bad5c79160d8ef33d7765f3d0744d5423020b19cf24c17ecb2f8"
+    }
+  ]
+}

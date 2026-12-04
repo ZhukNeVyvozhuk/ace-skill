@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "books": 20,
+  "entryContentsPreserved": 690,
+  "regexesCompiled": 668,
+  "targetedKeyAssertions": 12,
+  "greetingFieldsExcludedFromAllFiveCardSnapshots": true,
+  "scope": "Key matching and source-preservation checks only; not live ST, whole-prompt cost, semantic deduplication or exhaustive bilingual coverage"
+}

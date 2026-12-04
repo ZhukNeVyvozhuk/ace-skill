@@ -1,0 +1,359 @@
+{
+  "status": "PASS",
+  "entries": 690,
+  "changed": 59,
+  "positiveBilingualFixtures": 118,
+  "neutralEntryAssertions": 295,
+  "scenarios": [
+    {
+      "group": "claude",
+      "text": "He touches the bed and adjusts his topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#5"
+      ],
+      "afterIds": [
+        "pass3/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#5"
+      ],
+      "beforeContentTokens": 193,
+      "afterContentTokens": 193
+    },
+    {
+      "group": "claude",
+      "text": "A kiss on the cheek, then back to work.",
+      "beforeEntries": 0,
+      "afterEntries": 0,
+      "beforeIds": [],
+      "afterIds": [],
+      "beforeContentTokens": 0,
+      "afterContentTokens": 0
+    },
+    {
+      "group": "claude",
+      "text": "The pianist plays; his hands are tired.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/claude/Claude_Niel_2_History_and_Cast-3.json#8"
+      ],
+      "afterIds": [
+        "pass3/claude/Claude_Niel_2_History_and_Cast-3.json#8"
+      ],
+      "beforeContentTokens": 328,
+      "afterContentTokens": 328
+    },
+    {
+      "group": "claude",
+      "text": "Myself, shelf, clover, topcoat.",
+      "beforeEntries": 0,
+      "afterEntries": 0,
+      "beforeIds": [],
+      "afterIds": [],
+      "beforeContentTokens": 0,
+      "afterContentTokens": 0
+    },
+    {
+      "group": "claude",
+      "text": "Он поправил постель и надел перчатки.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/claude/Claude_Niel_3_World_Places_and_Secrets-3.json#10"
+      ],
+      "afterIds": [
+        "pass3/claude/Claude_Niel_3_World_Places_and_Secrets-3.json#10"
+      ],
+      "beforeContentTokens": 62,
+      "afterContentTokens": 62
+    },
+    {
+      "group": "hugo",
+      "text": "He touches the bed and adjusts his topcoat.",
+      "beforeEntries": 0,
+      "afterEntries": 0,
+      "beforeIds": [],
+      "afterIds": [],
+      "beforeContentTokens": 0,
+      "afterContentTokens": 0
+    },
+    {
+      "group": "hugo",
+      "text": "A kiss on the cheek, then back to work.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json#0"
+      ],
+      "afterIds": [
+        "pass3/hugo/TEST2_hugo_lorebook_4_intimacy.json#0"
+      ],
+      "beforeContentTokens": 595,
+      "afterContentTokens": 595
+    },
+    {
+      "group": "hugo",
+      "text": "The pianist plays; his hands are tired.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/hugo/TEST2_hugo_lorebook_1_character.json#2"
+      ],
+      "afterIds": [
+        "pass3/hugo/TEST2_hugo_lorebook_1_character.json#2"
+      ],
+      "beforeContentTokens": 77,
+      "afterContentTokens": 77
+    },
+    {
+      "group": "hugo",
+      "text": "Myself, shelf, clover, topcoat.",
+      "beforeEntries": 0,
+      "afterEntries": 0,
+      "beforeIds": [],
+      "afterIds": [],
+      "beforeContentTokens": 0,
+      "afterContentTokens": 0
+    },
+    {
+      "group": "hugo",
+      "text": "Он поправил постель и надел перчатки.",
+      "beforeEntries": 0,
+      "afterEntries": 0,
+      "beforeIds": [],
+      "afterIds": [],
+      "beforeContentTokens": 0,
+      "afterContentTokens": 0
+    },
+    {
+      "group": "florent",
+      "text": "He touches the bed and adjusts his topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "afterIds": [
+        "pass3/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "beforeContentTokens": 663,
+      "afterContentTokens": 663
+    },
+    {
+      "group": "florent",
+      "text": "A kiss on the cheek, then back to work.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "afterIds": [
+        "pass3/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "beforeContentTokens": 663,
+      "afterContentTokens": 663
+    },
+    {
+      "group": "florent",
+      "text": "The pianist plays; his hands are tired.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "afterIds": [
+        "pass3/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "beforeContentTokens": 663,
+      "afterContentTokens": 663
+    },
+    {
+      "group": "florent",
+      "text": "Myself, shelf, clover, topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "afterIds": [
+        "pass3/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "beforeContentTokens": 663,
+      "afterContentTokens": 663
+    },
+    {
+      "group": "florent",
+      "text": "Он поправил постель и надел перчатки.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "afterIds": [
+        "pass3/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ],
+      "beforeContentTokens": 663,
+      "afterContentTokens": 663
+    },
+    {
+      "group": "lucien",
+      "text": "He touches the bed and adjusts his topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "afterIds": [
+        "pass3/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "beforeContentTokens": 627,
+      "afterContentTokens": 627
+    },
+    {
+      "group": "lucien",
+      "text": "A kiss on the cheek, then back to work.",
+      "beforeEntries": 3,
+      "afterEntries": 3,
+      "beforeIds": [
+        "pass2/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#43",
+        "pass2/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#58",
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "afterIds": [
+        "pass3/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#43",
+        "pass3/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#58",
+        "pass3/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "beforeContentTokens": 817,
+      "afterContentTokens": 817
+    },
+    {
+      "group": "lucien",
+      "text": "The pianist plays; his hands are tired.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "afterIds": [
+        "pass3/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "beforeContentTokens": 627,
+      "afterContentTokens": 627
+    },
+    {
+      "group": "lucien",
+      "text": "Myself, shelf, clover, topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "afterIds": [
+        "pass3/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "beforeContentTokens": 627,
+      "afterContentTokens": 627
+    },
+    {
+      "group": "lucien",
+      "text": "Он поправил постель и надел перчатки.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "afterIds": [
+        "pass3/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ],
+      "beforeContentTokens": 627,
+      "afterContentTokens": 627
+    },
+    {
+      "group": "roger",
+      "text": "He touches the bed and adjusts his topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "afterIds": [
+        "pass3/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "beforeContentTokens": 568,
+      "afterContentTokens": 568
+    },
+    {
+      "group": "roger",
+      "text": "A kiss on the cheek, then back to work.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "afterIds": [
+        "pass3/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "beforeContentTokens": 568,
+      "afterContentTokens": 568
+    },
+    {
+      "group": "roger",
+      "text": "The pianist plays; his hands are tired.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "afterIds": [
+        "pass3/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "beforeContentTokens": 568,
+      "afterContentTokens": 568
+    },
+    {
+      "group": "roger",
+      "text": "Myself, shelf, clover, topcoat.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "afterIds": [
+        "pass3/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "beforeContentTokens": 568,
+      "afterContentTokens": 568
+    },
+    {
+      "group": "roger",
+      "text": "Он поправил постель и надел перчатки.",
+      "beforeEntries": 1,
+      "afterEntries": 1,
+      "beforeIds": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "afterIds": [
+        "pass3/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ],
+      "beforeContentTokens": 568,
+      "afterContentTokens": 568
+    }
+  ],
+  "excludedFeatures": [
+    "recursive/minimum-activation rescans",
+    "token-budget ordering/truncation",
+    "inclusion-group scoring",
+    "vector retrieval",
+    "sticky/cooldown history",
+    "character filters and prompt decorators",
+    "real macro/persona injections beyond test names",
+    "model generation"
+  ],
+  "limitations": [
+    "Explicit lexical cues can miss implicit intimacy.",
+    "Topic fixtures are synthetic, not exhaustive Russian morphology coverage.",
+    "Neutral examples do not prove that all irrelevant activations are eliminated.",
+    "Counts are initial-scan content only; no total prompt or live runtime claim."
+  ]
+}

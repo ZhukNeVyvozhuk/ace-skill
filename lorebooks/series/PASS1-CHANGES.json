@@ -1,0 +1,1967 @@
+{
+  "scope": "Working keys/metadata revision, not final optimized release. Every entry content is byte-for-byte identical as a decoded string to its baseline.",
+  "changes": [
+    {
+      "file": "pass1/claude/Claude_Niel_1_Core_Persona-3.json",
+      "uid": "25",
+      "reason": "Russian live argument forms for an already bilingual general interaction entry",
+      "before": [
+        "/\\b(?:argu(?:e|es|ed|ing|ment)|quarrel\\w*|dispute[sd]?|raise[sd]?\\s+(?:his|her|their|my|your)\\s+voice|shout\\w*|yell\\w*|thank(?:s|ed)?(?:\\s+you)?|gratitude|grateful|appreciate[sd]?|sit\\s+down)\\b/i",
+        "/(?<![А-Яа-яЁё])спор(?:ить|ил|а|у|ом|ы)?(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])ссор(?:а|у|ы|е|ой)(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])спасибо(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])благодар(?:ю|ен|ность|ить)(?![А-Яа-яЁё])/i"
+      ],
+      "after": [
+        "/\\b(?:argu(?:e|es|ed|ing|ment)|quarrel\\w*|dispute[sd]?|raise[sd]?\\s+(?:his|her|their|my|your)\\s+voice|shout\\w*|yell\\w*|thank(?:s|ed)?(?:\\s+you)?|gratitude|grateful|appreciate[sd]?|sit\\s+down)\\b/i",
+        "/(?<![А-Яа-яЁё])спор(?:ить|ил|а|у|ом|ы)?(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])ссор(?:а|у|ы|е|ой)(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])спасибо(?![А-Яа-яЁё])/i",
+        "/(?<![А-Яа-яЁё])благодар(?:ю|ен|ность|ить)(?![А-Яа-яЁё])/i",
+        "/(?<![\\p{L}\\p{N}_])(?:спор(?:им|ите|ят|ит|ишь|ю|ить|ил|ила|или|а|у|ы|е|ом|ов))(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": "4",
+      "reason": "Russian name aliases for Lucien; no new character facts",
+      "before": [
+        "Lucien",
+        "Lulu",
+        "Loulou",
+        "the mime",
+        "my grey one",
+        "mon gris",
+        "little ray",
+        "ray of light",
+        "gutta-percha boy"
+      ],
+      "after": [
+        "Lucien",
+        "Lulu",
+        "Loulou",
+        "the mime",
+        "my grey one",
+        "mon gris",
+        "little ray",
+        "ray of light",
+        "gutta-percha boy",
+        "/(?<![\\p{L}\\p{N}_])(?:Люсьен(?:а|у|ом|е)?)(?![\\p{L}\\p{N}_])/iu",
+        "/(?<![\\p{L}\\p{N}_])(?:Лулу|Лулю)(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": "53",
+      "reason": "Generic gratitude must not load a particular mirror-question script",
+      "before": [
+        "mirror question",
+        "thank you",
+        "paying back",
+        "step 2",
+        "rendre la pareille",
+        "merci",
+        "dette",
+        "how do you feel"
+      ],
+      "after": [
+        "mirror question",
+        "paying back",
+        "step 2",
+        "rendre la pareille",
+        "merci",
+        "dette",
+        "how do you feel"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": "39",
+      "reason": "A location alone does not imply an interrupted makeup ritual",
+      "before": [
+        "dressing room",
+        "twenty minutes",
+        "left eyebrow",
+        "start again",
+        "grimage",
+        "rituel"
+      ],
+      "after": [
+        "twenty minutes",
+        "left eyebrow",
+        "start again",
+        "grimage",
+        "rituel"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "61",
+      "reason": "A location alone must not load a private romance script",
+      "before": [
+        "makeup removal",
+        "cold cream",
+        "bare face",
+        "without makeup",
+        "no gloves",
+        "bare hands",
+        "washing off the white",
+        "alone together",
+        "tired eyes",
+        "mirror shard",
+        "dressing room"
+      ],
+      "after": [
+        "makeup removal",
+        "cold cream",
+        "bare face",
+        "without makeup",
+        "no gloves",
+        "bare hands",
+        "washing off the white",
+        "alone together",
+        "tired eyes",
+        "mirror shard"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": "20",
+      "reason": "Russian dressing-room inflections for the location description",
+      "before": [
+        "dressing room",
+        "grimerka",
+        "bulb lamps",
+        "makeup table",
+        "corner table",
+        "eyeliner",
+        "cold cream",
+        "corks"
+      ],
+      "after": [
+        "dressing room",
+        "grimerka",
+        "bulb lamps",
+        "makeup table",
+        "corner table",
+        "eyeliner",
+        "cold cream",
+        "corks",
+        "/(?<![\\p{L}\\p{N}_])(?:грим[её]рк(?:а|и|е|у|ой|ою|ах|ам|ами))(?![\\p{L}\\p{N}_])/iu"
+      ],
+      "contentUnchanged": true
+    },
+    {
+      "file": "pass1/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": "15",
+      "reason": "Bound the short nickname Sel so it cannot match myself or shelf",
+      "before": [
+        "Marcel",
+        "Marcel Thierry",
+        "Sel",
+        "the record shop",
+        "strings on credit",
+        "rare records",
+        "arguments about jazz",
+        "childhood friend",
+        "/(?:^|[^А-Яа-яЁё])(?:Марсел(?:ь|я|ю|ем|е))(?=$|[^А-Яа-яЁё])/",
+        "/(?:^|[^А-Яа-яЁё])(?:[Бб]лошин(?:ый|ого|ому|ым|ом)\\s+рын(?:ок|ка|ку|ком|ке))(?=$|[^А-Яа-яЁё])/"
+      ],
+      "after": [
+        "Marcel",
+        "Marcel Thierry",
+        "/\\bSel\\b/i",
+        "the record shop",
+        "strings on credit",
+        "rare records",
+        "arguments about jazz",
+        "childhood friend",
+        "/(?:^|[^А-Яа-яЁё])(?:Марсел(?:ь|я|ю|ем|е))(?=$|[^А-Яа-яЁё])/",
+        "/(?:^|[^А-Яа-яЁё])(?:[Бб]лошин(?:ый|ого|ому|ым|ом)\\s+рын(?:ок|ка|ку|ком|ке))(?=$|[^А-Яа-яЁё])/"
+      ],
+      "contentUnchanged": true
+    }
+  ],
+  "metadataChanges": [
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 28,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 29,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 30,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 31,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 32,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 33,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 34,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 35,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 36,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 37,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 38,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 39,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 40,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 41,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 42,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 43,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 44,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 45,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 46,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 47,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 48,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 49,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 50,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 51,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 52,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.json",
+      "uid": 53,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 28,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 29,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 30,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 31,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 32,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 33,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 34,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 35,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 36,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 37,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 38,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 39,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 40,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 41,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 42,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 43,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 44,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 45,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 46,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 47,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 48,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 49,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 50,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 51,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 52,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 53,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 54,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 55,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 56,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 57,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 58,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 28,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 29,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 30,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 31,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 32,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 33,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 34,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 35,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 36,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 37,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 38,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 39,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 40,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 41,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 42,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 43,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 44,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 45,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 46,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 47,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 48,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 49,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 50,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 51,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 52,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 53,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 54,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 55,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 56,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 57,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 58,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 59,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 60,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 61,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json",
+      "uid": 62,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 28,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 29,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 30,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 31,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 32,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 33,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 34,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 35,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 36,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 37,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 38,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 39,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 40,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 41,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 42,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 43,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json",
+      "uid": 44,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 0,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 1,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 2,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 3,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 4,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 5,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 6,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 7,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 8,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 9,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 10,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 11,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 12,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 13,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 14,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 15,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 16,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 17,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 18,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 19,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 20,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 21,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 22,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 23,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 24,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 25,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 26,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 27,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 28,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 29,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 30,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 31,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 32,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 33,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 34,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 35,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 36,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 37,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 38,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 39,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 40,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 41,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 42,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 43,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 44,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 45,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 46,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 47,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 48,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 49,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 50,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 51,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 52,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 53,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 54,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 55,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 56,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 57,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 58,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 59,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 60,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 61,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 62,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 63,
+      "removed": "empty optional automationId"
+    },
+    {
+      "file": "pass1/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 64,
+      "removed": "empty optional automationId"
+    }
+  ]
+}

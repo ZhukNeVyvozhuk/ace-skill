@@ -629,6 +629,138 @@
       "category": "regex-literal"
     },
     {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 2,
+      "sha256": "6f632ad6b28734bfb629ae4fbe63a8dd177a8aea30f9a6c1e283e93bd6242a58",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 3,
+      "sha256": "7a0ed25f34ad82457d85658e8fb9d792060cef17b070130f8cd284a755fceb13",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 4,
+      "sha256": "d7ae2a420ff2864918712bc464ca7f37f600c3970dbeaa24a5374069faea5847",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 5,
+      "sha256": "1b6426abc9f40e729dd5adc859b502a78d7b633a65e66a0573a29ae431cf07df",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 6,
+      "sha256": "f6d9f94bbf219eb371d447256bd0584cb8f16a4acef84268d55cf8a9d9e24bc9",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 7,
+      "sha256": "66661e8759c654e45a1c5f57b9e747dd9133e9530b4fcfe10ccdf7d3161c9d21",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 8,
+      "sha256": "ce4ab5af011363554a7a1516d7514ad32ead3099c68f49ce9e6f807ec645d1cb",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 9,
+      "sha256": "b8ccd17e259b634906b544c702428aa251f486f2555879a49a9767d8756368a8",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 10,
+      "sha256": "43d6f96b32c9d29c6d8f259ab4019a463deecdf5c7bce0afe9ca0ac24ef3dad4",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 11,
+      "sha256": "f74343e1a9947de489ac18092cdf89a556442a81e79567788857ba9dca0f2824",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 12,
+      "sha256": "d1d52ed57c6d69827bddc91e65681a7d49bc1f449c9634ee1c02354b5d871746",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 13,
+      "sha256": "53961649064b580c25f64b052bb3c0e9e4d282d11b525e13312c18d9bf3d0a6f",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 14,
+      "sha256": "217594bddbf2768a65500aeff91e827a5c46ef7fa9dd98c684a69f286ffb5914",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 15,
+      "sha256": "1520dc68e238f94e4ec58176e6ef9c88543b77f81d676c6ffd87c2e7e7aa09f6",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 16,
+      "sha256": "d2337659d8c11037dd3941fbc6a1ee12404b7141ace965e903416866cf5ff2a1",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 17,
+      "sha256": "e0417949ed00d29e24ac1d32eac8420fcf3ea8c9d498b5b3e58dd17b13ab5451",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 18,
+      "sha256": "0cf573d23a975e3d117b35b0b22fcffe9ce264cead70d50780265d29b695bd68",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 19,
+      "sha256": "911e118e271251a68f9c2d1c698cdfc054b0b092c13a9afc6f537cb082eee3a8",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 20,
+      "sha256": "4d3336059eef0b0ff404ac75586c3a8490d885e0c4b87b4ec8fd1dfc46f7d6b4",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 21,
+      "sha256": "3e6119e38b1ee5040fff7d31ab8e9507d09dfc4c96c1237b8f6c3df53b6f9530",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 22,
+      "sha256": "a67cb74634617ff56aee4186fe75e26a9172dd8aab7e2cedb9cc146b9020e1d3",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/fixtures/lorebooks/claude-niel-activation-texts.json",
+      "line": 23,
+      "sha256": "8c8c1126c55125d4e8e9ccdd336ef0d67fd9182af4534e64586277c8aca3c09a",
+      "category": "test-string"
+    },
+    {
       "path": "tests/fixtures/lorebooks/embedded-valid.json",
       "line": 14,
       "sha256": "7ed2545116115e0a18cc984e10b535d1b214c1fcf89aa4c2b02246c126979433",
@@ -1319,6 +1451,24 @@
       "category": "test-string"
     },
     {
+      "path": "tests/unit/lorebook-io.test.mjs",
+      "line": 13,
+      "sha256": "eb73530734e229c9740c9011f33038488568b145b9c610e97b37e9ab48947c9a",
+      "category": "regex-literal"
+    },
+    {
+      "path": "tests/unit/lorebook-io.test.mjs",
+      "line": 14,
+      "sha256": "617ba573dd74e2df70693af471a060aae38bbd245f1be2d91a116fbca25b0555",
+      "category": "test-string"
+    },
+    {
+      "path": "tests/unit/lorebook-io.test.mjs",
+      "line": 17,
+      "sha256": "4b5ef3b9214ef741b3121a332fdba12240af757dc8fb9876d58fb13c1b1a28c1",
+      "category": "test-string"
+    },
+    {
       "path": "tests/unit/russian-regex-fidelity.test.mjs",
       "line": 55,
       "sha256": "7c26c01f2994a6ba0c6b6b335ea87f6c31573c48947f13e9216d34709273d621",
@@ -1412,24 +1562,6 @@
       "path": "tests/unit/style-ban.test.mjs",
       "line": 43,
       "sha256": "d91c26699969f7403eeaa7de626e417637f1816f2a225da5bba4966c0d0b86f1",
-      "category": "test-string"
-    },
-    {
-      "path": "tests/unit/lorebook-io.test.mjs",
-      "line": 13,
-      "sha256": "eb73530734e229c9740c9011f33038488568b145b9c610e97b37e9ab48947c9a",
-      "category": "regex-literal"
-    },
-    {
-      "path": "tests/unit/lorebook-io.test.mjs",
-      "line": 14,
-      "sha256": "617ba573dd74e2df70693af471a060aae38bbd245f1be2d91a116fbca25b0555",
-      "category": "test-string"
-    },
-    {
-      "path": "tests/unit/lorebook-io.test.mjs",
-      "line": 17,
-      "sha256": "4b5ef3b9214ef741b3121a332fdba12240af757dc8fb9876d58fb13c1b1a28c1",
       "category": "test-string"
     }
   ]

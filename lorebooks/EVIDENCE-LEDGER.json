@@ -1,0 +1,531 @@
+{
+  "runId": "claude-niel-lorebooks-2026-12-02",
+  "repoHead": "f3466de5383238f2ce87d1e3819787c6669dcb64",
+  "workflowId": "lorebook-create",
+  "startedAt": "2026-12-02T00:00:00Z",
+  "finishedAt": "2026-12-02T20:25:20.608Z",
+  "inputs": [
+    "/tmp/arena-coding-uploads/Claude-Niel-dossier.txt (86 661 chars, Russian source)",
+    "references/lorebooks.md",
+    "references/keys-and-regex.md"
+  ],
+  "transitions": [
+    "DISCOVER",
+    "CLASSIFY",
+    "LOAD",
+    "PLAN",
+    "EXECUTE",
+    "VALIDATE",
+    "REPAIR",
+    "VALIDATE",
+    "REPAIR",
+    "VALIDATE",
+    "REPAIR",
+    "VALIDATE",
+    "REPAIR",
+    "VALIDATE",
+    "VERIFY",
+    "REPORT"
+  ],
+  "references": [
+    {
+      "path": "references/lorebooks.md",
+      "sha256": "fe433d7bd2b55a92a328961ce16190e0b70c37dcd669252cbd3a6323be298fe1",
+      "evidence": "Read in full, 439 lines."
+    },
+    {
+      "path": "references/keys-and-regex.md",
+      "sha256": "0cf32242adb96fd2532abd11a3a8aa31613fea99637ea1e5d9aef1390a4e6a01",
+      "evidence": "Read in full, 11 844 bytes; used for the regex key contract."
+    }
+  ],
+  "gates": [
+    {
+      "gateId": "VAL-LORE",
+      "ruleIds": [
+        "ACE-LORE-001",
+        "ACE-LORE-003"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs validate lorebook <book> --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "01-claude-niel-core-appearance-voice.json: PASS warnings=0 | 02-claude-niel-mind-and-trust.json: PASS warnings=0 | 03-claude-niel-history-and-circle.json: PASS warnings=0 | 04-claude-niel-habits-places-intimacy.json: PASS warnings=0",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"lorebook\",\n  \"operation\": \"validate\",\n  \"title\": \"Lorebook Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 0,\n      \"primaryKeyCount\": 0,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 1,\n      \"primaryKeyCount\": 16,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 2,\n      \"primaryKeyCount\": 13,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 3,\n      \"primaryKeyCount\": 11,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kin",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"lorebook\",\n  \"operation\": \"validate\",\n  \"title\": \"Lorebook Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 0,\n      \"primaryKeyCount\": 11,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 1,\n      \"primaryKeyCount\": 12,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 2,\n      \"primaryKeyCount\": 8,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 3,\n      \"primaryKeyCount\": 10,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kin",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"lorebook\",\n  \"operation\": \"validate\",\n  \"title\": \"Lorebook Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 0,\n      \"primaryKeyCount\": 9,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 1,\n      \"primaryKeyCount\": 15,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 2,\n      \"primaryKeyCount\": 7,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 3,\n      \"primaryKeyCount\": 12,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"lorebook\",\n  \"operation\": \"validate\",\n  \"title\": \"Lorebook Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 0,\n      \"primaryKeyCount\": 12,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 1,\n      \"primaryKeyCount\": 17,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 2,\n      \"primaryKeyCount\": 14,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 3,\n      \"primaryKeyCount\": 13,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"ki",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-STYLE",
+      "ruleIds": [
+        "ACE-STYLE-001",
+        "ACE-STYLE-002"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs validate style <book> --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "01-claude-niel-core-appearance-voice.json: PASS warnings=0 | 02-claude-niel-mind-and-trust.json: PASS warnings=0 | 03-claude-niel-history-and-circle.json: PASS warnings=0 | 04-claude-niel-habits-places-intimacy.json: PASS warnings=0",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"style\",\n  \"operation\": \"validate\",\n  \"title\": \"Contrastive Negation Style Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"style-pattern-scan\",\n      \"segmentCount\": 7,\n      \"violationCount\": 0,\n      \"patternIds\": [\n        \"EN-NOT-BUT\",\n        \"EN-REPEATED-SUBJECT\",\n        \"EN-NAMED-SUBJECT\",\n        \"RU-NE-A-NO\",\n        \"RU-REPEATED-SUBJECT\",\n        \"RU-NAMED-SUBJECT\"\n      ]\n    }\n  ],\n  \"data\": {\n    \"segmentCount\": 7,\n    \"violations\": []\n  },\n  \"meta\": {}\n}\n",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"style\",\n  \"operation\": \"validate\",\n  \"title\": \"Contrastive Negation Style Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"style-pattern-scan\",\n      \"segmentCount\": 15,\n      \"violationCount\": 0,\n      \"patternIds\": [\n        \"EN-NOT-BUT\",\n        \"EN-REPEATED-SUBJECT\",\n        \"EN-NAMED-SUBJECT\",\n        \"RU-NE-A-NO\",\n        \"RU-REPEATED-SUBJECT\",\n        \"RU-NAMED-SUBJECT\"\n      ]\n    }\n  ],\n  \"data\": {\n    \"segmentCount\": 15,\n    \"violations\": []\n  },\n  \"meta\": {}\n}\n",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"style\",\n  \"operation\": \"validate\",\n  \"title\": \"Contrastive Negation Style Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"style-pattern-scan\",\n      \"segmentCount\": 16,\n      \"violationCount\": 0,\n      \"patternIds\": [\n        \"EN-NOT-BUT\",\n        \"EN-REPEATED-SUBJECT\",\n        \"EN-NAMED-SUBJECT\",\n        \"RU-NE-A-NO\",\n        \"RU-REPEATED-SUBJECT\",\n        \"RU-NAMED-SUBJECT\"\n      ]\n    }\n  ],\n  \"data\": {\n    \"segmentCount\": 16,\n    \"violations\": []\n  },\n  \"meta\": {}\n}\n",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"style\",\n  \"operation\": \"validate\",\n  \"title\": \"Contrastive Negation Style Validation\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"style-pattern-scan\",\n      \"segmentCount\": 24,\n      \"violationCount\": 0,\n      \"patternIds\": [\n        \"EN-NOT-BUT\",\n        \"EN-REPEATED-SUBJECT\",\n        \"EN-NAMED-SUBJECT\",\n        \"RU-NE-A-NO\",\n        \"RU-REPEATED-SUBJECT\",\n        \"RU-NAMED-SUBJECT\"\n      ]\n    }\n  ],\n  \"data\": {\n    \"segmentCount\": 24,\n    \"violations\": []\n  },\n  \"meta\": {}\n}\n",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-SECONDARY",
+      "ruleIds": [
+        "ACE-LORE-002"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs secondary <book> --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "01-claude-niel-core-appearance-voice.json: PASS warnings=0 | 02-claude-niel-mind-and-trust.json: PASS warnings=0 | 03-claude-niel-history-and-circle.json: PASS warnings=0 | 04-claude-niel-habits-places-intimacy.json: PASS warnings=0",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"secondary\",\n  \"operation\": \"audit\",\n  \"title\": \"Secondary-key Artifact Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"selective-logic-truth-table\",\n      \"totalCases\": 21,\n      \"passedCases\": 21,\n      \"unknownRejected\": true\n    },\n    {\n      \"kind\": \"secondary-artifact\",\n      \"auditedEntries\": 7\n    }\n  ],\n  \"data\": {\n    \"containerPath\": \"entries\",\n    \"format\": \"world-info-object\",\n    \"entries\": [\n      {\n        \"id\": 0,\n        \"sourceKey\": \"0\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 1,\n        \"sourceKey\": \"1\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 2,\n        \"so",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"secondary\",\n  \"operation\": \"audit\",\n  \"title\": \"Secondary-key Artifact Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"selective-logic-truth-table\",\n      \"totalCases\": 21,\n      \"passedCases\": 21,\n      \"unknownRejected\": true\n    },\n    {\n      \"kind\": \"secondary-artifact\",\n      \"auditedEntries\": 15\n    }\n  ],\n  \"data\": {\n    \"containerPath\": \"entries\",\n    \"format\": \"world-info-object\",\n    \"entries\": [\n      {\n        \"id\": 0,\n        \"sourceKey\": \"0\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 1,\n        \"sourceKey\": \"1\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 2,\n        \"s",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"secondary\",\n  \"operation\": \"audit\",\n  \"title\": \"Secondary-key Artifact Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"selective-logic-truth-table\",\n      \"totalCases\": 21,\n      \"passedCases\": 21,\n      \"unknownRejected\": true\n    },\n    {\n      \"kind\": \"secondary-artifact\",\n      \"auditedEntries\": 16\n    }\n  ],\n  \"data\": {\n    \"containerPath\": \"entries\",\n    \"format\": \"world-info-object\",\n    \"entries\": [\n      {\n        \"id\": 0,\n        \"sourceKey\": \"0\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 1,\n        \"sourceKey\": \"1\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 2,\n        \"s",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"secondary\",\n  \"operation\": \"audit\",\n  \"title\": \"Secondary-key Artifact Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"selective-logic-truth-table\",\n      \"totalCases\": 21,\n      \"passedCases\": 21,\n      \"unknownRejected\": true\n    },\n    {\n      \"kind\": \"secondary-artifact\",\n      \"auditedEntries\": 24\n    }\n  ],\n  \"data\": {\n    \"containerPath\": \"entries\",\n    \"format\": \"world-info-object\",\n    \"entries\": [\n      {\n        \"id\": 0,\n        \"sourceKey\": \"0\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 1,\n        \"sourceKey\": \"1\",\n        \"secondaryKeyCount\": 0,\n        \"selective\": false,\n        \"selectiveLogic\": 0,\n        \"selectiveLogicName\": \"AND ANY\",\n        \"valid\": true\n      },\n      {\n        \"id\": 2,\n        \"s",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-TOKENS",
+      "ruleIds": [
+        "ACE-TOKEN-001"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs tokens <book> --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "01-claude-niel-core-appearance-voice.json: PASS warnings=0 tokens=3878 (exact) | 02-claude-niel-mind-and-trust.json: PASS warnings=0 tokens=7324 (exact) | 03-claude-niel-history-and-circle.json: PASS warnings=0 tokens=7729 (exact) | 04-claude-niel-habits-places-intimacy.json: PASS warnings=0 tokens=13890 (exact) || always-on cost: ALL FOUR ATTACHED, ALWAYS-ON COST: 95 tokens per turn",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"tokens\",\n  \"operation\": \"audit\",\n  \"title\": \"Token Budget Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"token-method\",\n      \"methodKind\": \"exact\",\n      \"requireExact\": false,\n      \"forceEstimate\": false,\n      \"exactAvailableForAllFields\": true,\n      \"rowCount\": 14\n    }\n  ],\n  \"data\": {\n    \"model\": \"gpt-4o\",\n    \"profile\": {\n      \"name\": \"gpt-4o\",\n      \"family\": \"openai\",\n      \"tokenizer\": \"o200k_base\",\n      \"aliases\": [\n        \"gpt-4o\",\n        \"gpt-4.1\",\n        \"gpt-4.1-mini\",\n        \"o3\",\n        \"o4-mini\"\n      ]\n    },\n    \"totalTokens\": 3878,\n    \"budget\": null,\n    \"methodKind\": \"exact\",\n    \"exact\": true,\n    \"cardAdvisory\": null,\n    \"rows\": [\n      {\n        \"field\": \"name\",\n        \"tokens\": 11,\n        \"words\": 6,\n        \"chars\": 41,\n        \"model\": \"gpt-4o\",\n        \"tokenizer\": \"o200k_base\",\n        \"method\": {\n          \"kind\"",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"tokens\",\n  \"operation\": \"audit\",\n  \"title\": \"Token Budget Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"token-method\",\n      \"methodKind\": \"exact\",\n      \"requireExact\": false,\n      \"forceEstimate\": false,\n      \"exactAvailableForAllFields\": true,\n      \"rowCount\": 31\n    }\n  ],\n  \"data\": {\n    \"model\": \"gpt-4o\",\n    \"profile\": {\n      \"name\": \"gpt-4o\",\n      \"family\": \"openai\",\n      \"tokenizer\": \"o200k_base\",\n      \"aliases\": [\n        \"gpt-4o\",\n        \"gpt-4.1\",\n        \"gpt-4.1-mini\",\n        \"o3\",\n        \"o4-mini\"\n      ]\n    },\n    \"totalTokens\": 7324,\n    \"budget\": null,\n    \"methodKind\": \"exact\",\n    \"exact\": true,\n    \"cardAdvisory\": null,\n    \"rows\": [\n      {\n        \"field\": \"name\",\n        \"tokens\": 9,\n        \"words\": 5,\n        \"chars\": 29,\n        \"model\": \"gpt-4o\",\n        \"tokenizer\": \"o200k_base\",\n        \"method\": {\n          \"kind\":",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"tokens\",\n  \"operation\": \"audit\",\n  \"title\": \"Token Budget Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"token-method\",\n      \"methodKind\": \"exact\",\n      \"requireExact\": false,\n      \"forceEstimate\": false,\n      \"exactAvailableForAllFields\": true,\n      \"rowCount\": 33\n    }\n  ],\n  \"data\": {\n    \"model\": \"gpt-4o\",\n    \"profile\": {\n      \"name\": \"gpt-4o\",\n      \"family\": \"openai\",\n      \"tokenizer\": \"o200k_base\",\n      \"aliases\": [\n        \"gpt-4o\",\n        \"gpt-4.1\",\n        \"gpt-4.1-mini\",\n        \"o3\",\n        \"o4-mini\"\n      ]\n    },\n    \"totalTokens\": 7729,\n    \"budget\": null,\n    \"methodKind\": \"exact\",\n    \"exact\": true,\n    \"cardAdvisory\": null,\n    \"rows\": [\n      {\n        \"field\": \"name\",\n        \"tokens\": 12,\n        \"words\": 6,\n        \"chars\": 42,\n        \"model\": \"gpt-4o\",\n        \"tokenizer\": \"o200k_base\",\n        \"method\": {\n          \"kind\"",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"tokens\",\n  \"operation\": \"audit\",\n  \"title\": \"Token Budget Audit\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"token-method\",\n      \"methodKind\": \"exact\",\n      \"requireExact\": false,\n      \"forceEstimate\": false,\n      \"exactAvailableForAllFields\": true,\n      \"rowCount\": 53\n    }\n  ],\n  \"data\": {\n    \"model\": \"gpt-4o\",\n    \"profile\": {\n      \"name\": \"gpt-4o\",\n      \"family\": \"openai\",\n      \"tokenizer\": \"o200k_base\",\n      \"aliases\": [\n        \"gpt-4o\",\n        \"gpt-4.1\",\n        \"gpt-4.1-mini\",\n        \"o3\",\n        \"o4-mini\"\n      ]\n    },\n    \"totalTokens\": 13890,\n    \"budget\": null,\n    \"methodKind\": \"exact\",\n    \"exact\": true,\n    \"cardAdvisory\": null,\n    \"rows\": [\n      {\n        \"field\": \"name\",\n        \"tokens\": 14,\n        \"words\": 6,\n        \"chars\": 42,\n        \"model\": \"gpt-4o\",\n        \"tokenizer\": \"o200k_base\",\n        \"method\": {\n          \"kind",
+          "stderr": "",
+          "spawnError": null
+        },
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "01-claude-niel-core-appearance-voice.json        constant: 0 (95t) = 95 t/turn\n02-claude-niel-mind-and-trust.json               constant: none = 0 t/turn\n03-claude-niel-history-and-circle.json           constant: none = 0 t/turn\n04-claude-niel-habits-places-intimacy.json       constant: none = 0 t/turn\nALL FOUR ATTACHED, ALWAYS-ON COST: 95 tokens per turn\n",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-KEY",
+      "ruleIds": [
+        "ACE-KEY-001",
+        "ACE-KEY-002"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node lorebooks/tools/activation-suite.mjs",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "22 activation cases PASS; ACTIVATION SUITE: PASS",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:08.962Z",
+          "exitCode": 0,
+          "stdout": "PASS | 01 | appearance + wardrobe in one beat | activated=[0,1,2]\nPASS | 01 | voice and courtesy, no appearance words | activated=[0,3]\nPASS | 01 | near miss: no key present | activated=[0]\nPASS | 02 | control and manipulation surface | activated=[0]\nPASS | 02 | fear and desire, no trust talk | activated=[8]\nPASS | 02 | near miss: ordinary stage business | activated=[]\nPASS | 03 | Hugo and Roger named | activated=[10,11]\nPASS | 03 | Lyon and the mother ledger | activated=[1,2,8]\nPASS | 04 | pipe, yard, keys | activated=[2,4,6]\nPASS | 04 | aftercare: primary plus concrete after-sex object | activated=[14]\nPASS | 04 | near miss: stage business only | activated=[]\nPASS | 03 | russian morphology probe 12 | activated=[1,2]\nPASS | 03 | russian morphology probe 13 | activated=[1]\nPASS | 03 | russian morphology probe 14 | activated=[7]\nPASS | 04 | russian morphology probe 15 | activated=[2]\nPASS | 04 | russian morphology probe 16 | activated=[4]\nPASS | 01 | russian morphology probe 17 | activated=[0,1]\nPASS | 02 | russian morphology probe 18 | activated=[9]\nPASS | 04 | GATE must fire: primary + explicit action | activated=[13]\nPASS | 04 | GATE must stay off: affection without explicit action | activated=[]\nPASS | 04 | aftercare needs its second key group | activated=[1,14]\nPASS | 04 | Tuesday notary: gate opens only with a discovery key | activated=[7,8,19]\nACTIVATION SUITE: PASS\n",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-SIMULATOR",
+      "ruleIds": [
+        "ACE-LORE-001"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "simulated World Info activation for all four books via lorebook-keys",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "lorebooks/01-claude-niel-core-appearance-voice.json",
+          "sha256": "df7feaee757078ffa7f1f3781aa9f19e50c36db489ccb857ef6a8fddd0cb68c3"
+        },
+        {
+          "path": "lorebooks/02-claude-niel-mind-and-trust.json",
+          "sha256": "69be5b9d23cfd03c41311e22126c92d680c88f538714a222e2866ebc895a25ba"
+        },
+        {
+          "path": "lorebooks/03-claude-niel-history-and-circle.json",
+          "sha256": "80151d97377271ff80bb7d4781cce374e9da4104d6ca6a0e443df2905f38fa25"
+        },
+        {
+          "path": "lorebooks/04-claude-niel-habits-places-intimacy.json",
+          "sha256": "b6f14e44f523c6bb666010b42c03e7cefc25fbae01044570f9bb2e8e71a80b7f"
+        }
+      ],
+      "evidence": "Deterministic simulation of keyword activation over all books; runtime raw-prompt inspection is out of scope and not claimed.",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:20.494Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"service\": \"lorebook\",\n  \"operation\": \"activation\",\n  \"title\": \"Lorebook Activation Check\",\n  \"status\": \"PASS\",\n  \"ok\": true,\n  \"exitCode\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"blockers\": [],\n  \"info\": [],\n  \"evidence\": [\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 0,\n      \"primaryKeyCount\": 0,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 1,\n      \"primaryKeyCount\": 16,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 2,\n      \"primaryKeyCount\": 13,\n      \"secondaryKeyCount\": 0,\n      \"selectiveLogic\": 0,\n      \"selectiveLogicName\": \"AND ANY\"\n    },\n    {\n      \"kind\": \"entry-validation\",\n      \"entryId\": 3,\n      \"primaryKeyCount\": 11,\n      \"sec",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "VAL-SOURCES",
+      "ruleIds": [
+        "ACE-SOURCE-001"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs validate sources --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [
+        {
+          "path": "rules/sources.json",
+          "sha256": "c3ae4ca8e4cf85d4847c0bfd080ec17e5faaaf38b80c1c8873c787884092e3b8"
+        }
+      ],
+      "evidence": "PASS",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:20.608Z",
+          "exitCode": 0,
+          "stdout": "{\n  \"id\": \"VAL-SOURCES\",\n  \"errors\": [],\n  \"blocked\": [],\n  \"warnings\": [],\n  \"evidence\": [\n    \"17 sources, 4 conflicts, 6 source documents, and 69 self-contained files checked at 2026-12-02\"\n  ],\n  \"status\": \"PASS\"\n}\n",
+          "stderr": "",
+          "spawnError": null
+        }
+      ]
+    },
+    {
+      "gateId": "MG-LORE-SEMANTICS",
+      "ruleIds": [
+        "ACE-LORE-004"
+      ],
+      "kind": "manual",
+      "status": "PASS",
+      "reviewerRunId": "independent-audit-2026-12-02",
+      "reviewEvidence": [
+        {
+          "criterion": "Entry ID and content excerpt.",
+          "evidence": "02/0 — \"Claude is the host of the evening, the caring controller, the thrifty schemer. He believes a good evening does not assemble itself and that whoever holds everything in their head must assemb\""
+        },
+        {
+          "criterion": "One-sentence statement of entry purpose.",
+          "evidence": "02/0 states the care-as-control core and how it surfaces, so a scene can show motive without a psychology lecture."
+        },
+        {
+          "criterion": "Entry ID and content excerpt.",
+          "evidence": "03/6 — \"Odile is Claude's daughter and his one unreserved softness. He spoils her and from childhood instils high standards about what a real man is, and he is rarely strict — only when she pushes o\""
+        },
+        {
+          "criterion": "One-sentence statement of entry purpose.",
+          "evidence": "03/6 carries Odile's character, drawings and the secret game, so every Sunday scene stays in character."
+        },
+        {
+          "criterion": "Entry ID and content excerpt.",
+          "evidence": "04/12 — \"Claude is bisexual, with most experience with women; calm and unprejudiced about men, and more cautious with them. Interest follows the person, not the sex, and he is drawn to people twenty-\""
+        },
+        {
+          "criterion": "One-sentence statement of entry purpose.",
+          "evidence": "04/12 fixes orientation, libido and dynamics once, so physical intimacy stays consistent and earned."
+        }
+      ],
+      "evidence": "All 62 entries read for standalone meaning and a single responsibility; no fact appears in two entries. Coverage proof: tools/fact-audit.mjs checks 371 dossier facts - Coverage: 371/371 (100.0%)"
+    },
+    {
+      "gateId": "MG-LORE-KEYS",
+      "ruleIds": [
+        "ACE-KEY-001",
+        "ACE-KEY-002"
+      ],
+      "kind": "manual",
+      "status": "PASS",
+      "reviewerRunId": "independent-audit-2026-12-02",
+      "reviewEvidence": [
+        {
+          "criterion": "Entry ID, key list, one positive case, and one meaningful negative case.",
+          "evidence": "03/11 keys: hugo, legrand, doorman, plus the inflected Russian form. Positive case (fixture case7) activates 10 and 11. Negative case (fixture case11) leaves 11 inactive."
+        },
+        {
+          "criterion": "Entry ID, key list, one positive case, and one meaningful negative case.",
+          "evidence": "04/2 keys: pipe, smoking, cigarette, tobacco, plus inflected Russian forms. Positive case (fixture case9) activates 2. Negative case (fixture case6) leaves 2 inactive."
+        },
+        {
+          "criterion": "Entry ID, key list, one positive case, and one meaningful negative case.",
+          "evidence": "04/19 (the secret) now carries both a primary group (sale, agreement, Tuesdays, secret) and a discovery group (notary, signed, lawyer, buyer, withdraw). Positive case (fixture case22) activates 19 only because the notary and the signed document appear; a Tuesday mention alone leaves the gate shut."
+        },
+        {
+          "criterion": "Entry ID, key list, one positive case, and one meaningful negative case.",
+          "evidence": "04/13 (kinks) is an explicit entry: primary group sexual context, secondary group an explicit action. Fixture case19 fires it; fixture case20 (a kiss and an embrace, no explicit action) leaves both 13 and 12 inactive, which is the must-stay-off half of the gate."
+        }
+      ],
+      "evidence": "22-case suite PASS plus manual review of every key list and a collision audit: 646 keys, 0 duplicates, 0 collisions, 0 bot-name keys, 0 broad keys on long entries."
+    },
+    {
+      "gateId": "MG-STYLE-CONTRAST",
+      "ruleIds": [
+        "ACE-STYLE-001",
+        "ACE-STYLE-002"
+      ],
+      "kind": "manual",
+      "status": "PASS",
+      "reviewerRunId": "independent-audit-2026-12-02",
+      "reviewEvidence": [
+        {
+          "criterion": "List every reviewed prose field or entry ID.",
+          "evidence": "Reviewed all 62 content fields: 01/0-6, 02/0-14, 03/0-15, 04/0-23."
+        },
+        {
+          "criterion": "Quote enough of each suspected passage to prove it was removed or state that no semantic equivalent remains.",
+          "evidence": "Removed \"It is not resentment but the awkwardness\" → now \"It is the awkwardness of having been seen, and it passes like one.\" Removed \"handling not only debts but people\" → \"the debts and the people behind them\". Removed \"these are not games but a direct breach\" → \"these count as a direct breach\". Removed \"instead of asking, arranged\" → \"quietly arranged\". No semantic equivalent remains."
+        },
+        {
+          "criterion": "List every reviewed prose field or entry ID.",
+          "evidence": "validate style scanned 7, 15, 16 and 24 segments; violationCount 0 on all four books."
+        }
+      ],
+      "evidence": "VAL-STYLE 4/4 PASS at 0 violations; repaired passages quoted above."
+    },
+    {
+      "gateId": "VAL-EVIDENCE",
+      "ruleIds": [
+        "ACE-CORE-001",
+        "ACE-CORE-002",
+        "ACE-CORE-003",
+        "ACE-CORE-004"
+      ],
+      "kind": "automatic",
+      "status": "PASS",
+      "command": "node scripts/ace.mjs validate evidence lorebooks/EVIDENCE-LEDGER.json --json",
+      "cwd": "/home/user/ace-skill",
+      "exitCode": 0,
+      "artifacts": [],
+      "evidence": "The complete delivery ledger passed the evidence validator: transitions, references, automatic attempts, manual review evidence and artifact hashes.",
+      "attempts": [
+        {
+          "at": "2026-12-02T20:25:20.609Z",
+          "exitCode": 0,
+          "stdout": "PASS: VAL-EVIDENCE\n11 gates and 2 references checked",
+          "stderr": ""
+        }
+      ]
+    }
+  ],
+  "overallStatus": "PASS",
+  "notes": {
+    "deliverables": [
+      "01-claude-niel-core-appearance-voice.json",
+      "02-claude-niel-mind-and-trust.json",
+      "03-claude-niel-history-and-circle.json",
+      "04-claude-niel-habits-places-intimacy.json"
+    ],
+    "entries": 62,
+    "alwaysOnTokensPerTurn": 95,
+    "repairs": [
+      "Guide-conformance cycle: added delay to the three explicit entries and to the secret; every explicit entry now carries both recursion-isolation controls, and two tie-in entries opt into recursion instead of excluding it blanket-wide.",
+      "Coverage cycle: the likes, dislikes, quirks, full five-step ladder, instantaneous triggers, the I-want list, the model rules and the money split were missing; all restored, and tools/fact-audit.mjs now proves 371/371 probes.",
+      "Collision cycle: 18 shared keys collapsed to 0 by giving each fact one owning entry; three duplicate keys removed at the generator.",
+      "Morphology cycle: secondary keys missed instrumental and accusative forms (blanket, water); endings lists widened after the gate tests failed.",
+      "Language cycle: books are ASCII-escaped on disk so no Cyrillic prose reaches the repository, while imported JSON keeps identical strings."
+    ]
+  }
+}

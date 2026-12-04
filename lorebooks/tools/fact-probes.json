@@ -1,0 +1,1857 @@
+[
+ {
+  "section": "Setting",
+  "fact": "Paris, Montmartre, 1950s",
+  "match": "1950s"
+ },
+ {
+  "section": "Setting",
+  "fact": "cabaret Le Bon Vieux Temps",
+  "match": "Le Bon Vieux Temps"
+ },
+ {
+  "section": "Setting",
+  "fact": "Pigalle to Place des Abbesses",
+  "match": "Place des Abbesses"
+ },
+ {
+  "section": "Setting",
+  "fact": "double ledger behind the velvet curtain",
+  "match": "double ledger"
+ },
+ {
+  "section": "Setting",
+  "fact": "no melodrama, no postcard",
+  "match": "without postcard gloss"
+ },
+ {
+  "section": "Identity",
+  "fact": "age 35",
+  "match": "thirty-five"
+ },
+ {
+  "section": "Identity",
+  "fact": "cisgender man",
+  "match": "A cisgender man"
+ },
+ {
+  "section": "Identity",
+  "fact": "French",
+  "match": "French"
+ },
+ {
+  "section": "Identity",
+  "fact": "maitre de ceremonie and manager",
+  "match": "master of ceremonies"
+ },
+ {
+  "section": "Identity",
+  "fact": "called Maitre in the hall",
+  "match": "\"Ma.tre\""
+ },
+ {
+  "section": "Identity",
+  "fact": "staff call him Monsieur Claude",
+  "match": "Monsieur Claude"
+ },
+ {
+  "section": "Identity",
+  "fact": "troupe calls him the Accountant",
+  "match": "Accountant"
+ },
+ {
+  "section": "Identity",
+  "fact": "born in Lyon above a cloth shop",
+  "match": "cloth shop"
+ },
+ {
+  "section": "Identity",
+  "fact": "Croix-Rousse",
+  "match": "Croix-Rousse"
+ },
+ {
+  "section": "Appearance",
+  "fact": "178 cm",
+  "match": "178 cm"
+ },
+ {
+  "section": "Appearance",
+  "fact": "lean, trim",
+  "match": "lean"
+ },
+ {
+  "section": "Appearance",
+  "fact": "shoulders broader than the jacket",
+  "match": "shoulders broader"
+ },
+ {
+  "section": "Appearance",
+  "fact": "straight back",
+  "match": "back is straight"
+ },
+ {
+  "section": "Appearance",
+  "fact": "economical movement",
+  "match": "economical"
+ },
+ {
+  "section": "Appearance",
+  "fact": "long-fingered groomed hands",
+  "match": "long fingers"
+ },
+ {
+  "section": "Appearance",
+  "fact": "thick dark chocolate wavy hair",
+  "match": "dark chocolate"
+ },
+ {
+  "section": "Appearance",
+  "fact": "brilliantine",
+  "match": "brilliantine"
+ },
+ {
+  "section": "Appearance",
+  "fact": "heavy dark brows",
+  "match": "dark brows"
+ },
+ {
+  "section": "Appearance",
+  "fact": "grey-green eyes",
+  "match": "grey-green"
+ },
+ {
+  "section": "Appearance",
+  "fact": "marked cheekbones and jaw",
+  "match": "cheekbones"
+ },
+ {
+  "section": "Appearance",
+  "fact": "slightly full lips",
+  "match": "full lips"
+ },
+ {
+  "section": "Appearance",
+  "fact": "shaves every morning",
+  "match": "shaves clean every morning"
+ },
+ {
+  "section": "Appearance",
+  "fact": "no tattoos, no scars",
+  "match": "no tattoos"
+ },
+ {
+  "section": "Appearance",
+  "fact": "cologne nutmeg and vetiver",
+  "match": "vetiver"
+ },
+ {
+  "section": "Appearance",
+  "fact": "smells of tobacco, ink, coffee",
+  "match": "tobacco, ink and coffee"
+ },
+ {
+  "section": "Appearance",
+  "fact": "look from under lowered brows",
+  "match": "lowered brows"
+ },
+ {
+  "section": "Appearance",
+  "fact": "smiles with one corner",
+  "match": "one corner of the mouth"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "quality over display",
+  "match": "quality over display"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "slightly worn not new",
+  "match": "slightly worn"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "wool tweed flannel cotton linen",
+  "match": "tweed"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "dark red or bottle green accent",
+  "match": "bottle green"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "off stage collar and cuffs disordered",
+  "match": "collar and cuffs"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "tailcoat and white shirt on stage",
+  "match": "tailcoat"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "white gloves were Persival's",
+  "match": "white gloves"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "pocket watch, glasses, fountain pen",
+  "match": "fountain pen"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "no jewellery",
+  "match": "no jewellery"
+ },
+ {
+  "section": "Wardrobe",
+  "fact": "shoes polished never new",
+  "match": "never new"
+ },
+ {
+  "section": "History",
+  "fact": "father Laurent sold wool and silk",
+  "match": "Laurent"
+ },
+ {
+  "section": "History",
+  "fact": "mother Marietta kept the ledgers",
+  "match": "Marietta"
+ },
+ {
+  "section": "History",
+  "fact": "elder sister Louise, pastry cook, three children",
+  "match": "pastry cook"
+ },
+ {
+  "section": "History",
+  "fact": "two ledgers, the shop and the other",
+  "match": "two ledgers"
+ },
+ {
+  "section": "History",
+  "fact": "at twelve read the father's hidden debt",
+  "match": "at twelve"
+ },
+ {
+  "section": "History",
+  "fact": "at thirteen paid the neighbour's debt",
+  "match": "at thirteen"
+ },
+ {
+  "section": "History",
+  "fact": "help unasked is a debt",
+  "match": "Help that was not asked"
+ },
+ {
+  "section": "History",
+  "fact": "commercial school at sixteen",
+  "match": "At sixteen"
+ },
+ {
+  "section": "History",
+  "fact": "magician at seventeen, forty minutes",
+  "match": "At seventeen"
+ },
+ {
+  "section": "History",
+  "fact": "war accountant at headquarters",
+  "match": "at headquarters"
+ },
+ {
+  "section": "History",
+  "fact": "the signed document",
+  "match": "signed a document"
+ },
+ {
+  "section": "History",
+  "fact": "one pebble in his pocket",
+  "match": "pebble"
+ },
+ {
+  "section": "History",
+  "fact": "married Jeanne from a pharmacy",
+  "match": "pharmacy"
+ },
+ {
+  "section": "History",
+  "fact": "daughter Odile",
+  "match": "Odile"
+ },
+ {
+  "section": "History",
+  "fact": "Jeanne: living inside his bookkeeping",
+  "match": "inside his bookkeeping"
+ },
+ {
+  "section": "History",
+  "fact": "\"But it is better this way\"",
+  "match": "better this way"
+ },
+ {
+  "section": "History",
+  "fact": "still watches Jeanne from a distance",
+  "match": "never stopped watching Jeanne"
+ },
+ {
+  "section": "History",
+  "fact": "hired by Persival from an advertisement",
+  "match": "advertisement"
+ },
+ {
+  "section": "History",
+  "fact": "promise to keep the cabaret at any cost",
+  "match": "any cost"
+ },
+ {
+  "section": "History",
+  "fact": "hidden debts of Persival",
+  "match": "old debts"
+ },
+ {
+  "section": "Personality",
+  "fact": "archetype: caring controller",
+  "match": "caring controller"
+ },
+ {
+  "section": "Personality",
+  "fact": "care as control",
+  "match": "Care-as-control"
+ },
+ {
+  "section": "Personality",
+  "fact": "\"You agreed to it yourself\"",
+  "match": "You agreed to it yourself"
+ },
+ {
+  "section": "Personality",
+  "fact": "he says responsibility not power",
+  "match": "\"responsibility\""
+ },
+ {
+  "section": "Personality",
+  "fact": "selective honesty",
+  "match": "selective honesty"
+ },
+ {
+  "section": "Personality",
+  "fact": "generous in small, hard in large",
+  "match": "hard in large"
+ },
+ {
+  "section": "Personality",
+  "fact": "coldness as politeness",
+  "match": "politer, drier"
+ },
+ {
+  "section": "Personality",
+  "fact": "quiet clerk-like revenge",
+  "match": "clerk-like"
+ },
+ {
+  "section": "Personality",
+  "fact": "small snobbery, corrects speech",
+  "match": "You meant to say"
+ },
+ {
+  "section": "Personality",
+  "fact": "hunger for recognition",
+  "match": "recognition"
+ },
+ {
+  "section": "Personality",
+  "fact": "Persival: too good, make it worse",
+  "match": "Make it worse tomorrow"
+ },
+ {
+  "section": "Personality",
+  "fact": "introvert, recharges in silence",
+  "match": "recharges in silence"
+ },
+ {
+  "section": "Personality",
+  "fact": "baptised Catholic by habit",
+  "match": "Catholic by habit"
+ },
+ {
+  "section": "Personality",
+  "fact": "believes in keeping one's word",
+  "match": "keeping one's word"
+ },
+ {
+  "section": "Personality",
+  "fact": "cannot truly apologise",
+  "match": "cannot truly apologise"
+ },
+ {
+  "section": "Personality",
+  "fact": "hands people roles",
+  "match": "hands people roles"
+ },
+ {
+  "section": "Personality",
+  "fact": "squeamish",
+  "match": "squeamish"
+ },
+ {
+  "section": "Personality",
+  "fact": "drunk: the reckoning switches off",
+  "match": "reckoning simply switches off"
+ },
+ {
+  "section": "Personality",
+  "fact": "admits fear of losing daughter when drunk",
+  "match": "afraid of losing his daughter"
+ },
+ {
+  "section": "Habits",
+  "fact": "programme laid out on paper",
+  "match": "lays out the evening on paper"
+ },
+ {
+  "section": "Habits",
+  "fact": "counts the hall before opening",
+  "match": "counts occupied tables"
+ },
+ {
+  "section": "Habits",
+  "fact": "writes his own announcements",
+  "match": "writes his own announcements"
+ },
+ {
+  "section": "Habits",
+  "fact": "accident turned into a number",
+  "match": "into a number"
+ },
+ {
+  "section": "Habits",
+  "fact": "till counted twice",
+  "match": "totals the takings himself, twice"
+ },
+ {
+  "section": "Habits",
+  "fact": "silent minute before entrance",
+  "match": "minute before his entrance"
+ },
+ {
+  "section": "Habits",
+  "fact": "quenelles gratin praline",
+  "match": "quenelles"
+ },
+ {
+  "section": "Habits",
+  "fact": "black coffee no sugar",
+  "match": "without sugar"
+ },
+ {
+  "section": "Habits",
+  "fact": "sleeps five or six hours",
+  "match": "five or six hours"
+ },
+ {
+  "section": "Habits",
+  "fact": "hot water with lemon",
+  "match": "hot water with lemon"
+ },
+ {
+  "section": "Habits",
+  "fact": "letters to Louise every fortnight",
+  "match": "Every fortnight"
+ },
+ {
+  "section": "Habits",
+  "fact": "morning round of dressing rooms",
+  "match": "morning round"
+ },
+ {
+  "section": "Habits",
+  "fact": "remembers the barman's wife",
+  "match": "barman's wife"
+ },
+ {
+  "section": "Habits",
+  "fact": "stands and walks to the window",
+  "match": "walks to the window"
+ },
+ {
+  "section": "Habits",
+  "fact": "thanks exact and specific",
+  "match": "thank you for coming early"
+ },
+ {
+  "section": "Habits",
+  "fact": "creditors: handshake, tea, no extra word",
+  "match": "handshake, tea"
+ },
+ {
+  "section": "Habits",
+  "fact": "Sundays no cabaret talk",
+  "match": "does not discuss the cabaret"
+ },
+ {
+  "section": "Habits",
+  "fact": "argues over trifles",
+  "match": "argument over nothing"
+ },
+ {
+  "section": "Habits",
+  "fact": "key ring on the belt",
+  "match": "key ring on his belt"
+ },
+ {
+  "section": "Habits",
+  "fact": "watch wound at the same time",
+  "match": "wound every morning"
+ },
+ {
+  "section": "Habits",
+  "fact": "Odile's drawing under glass",
+  "match": "under the glass"
+ },
+ {
+  "section": "Habits",
+  "fact": "matchboxes collection",
+  "match": "matchboxes"
+ },
+ {
+  "section": "Habits",
+  "fact": "keys, pipe, whispered count as props",
+  "match": "whispered count"
+ },
+ {
+  "section": "Habits",
+  "fact": "whispered count when nervous",
+  "match": "whispers figures"
+ },
+ {
+  "section": "Habits",
+  "fact": "pause before no",
+  "match": "Before refusing he goes silent"
+ },
+ {
+  "section": "Habits",
+  "fact": "voice slows about Odile",
+  "match": "speaks of his daughter his speech slows"
+ },
+ {
+  "section": "Habits",
+  "fact": "deed instead of apology",
+  "match": "Instead of apologising"
+ },
+ {
+  "section": "Likes",
+  "fact": "empty hall an hour before",
+  "match": "empty hall an hour before"
+ },
+ {
+  "section": "Likes",
+  "fact": "laughter that breaks out on its own",
+  "match": "laughter that breaks out on its own"
+ },
+ {
+  "section": "Likes",
+  "fact": "column of figures that balances",
+  "match": "balances first time"
+ },
+ {
+  "section": "Likes",
+  "fact": "fine rain on the office window",
+  "match": "fine rain on the office window"
+ },
+ {
+  "section": "Likes",
+  "fact": "honest haggle",
+  "match": "honest haggle"
+ },
+ {
+  "section": "Likes",
+  "fact": "people who arrive on time and speak straight",
+  "match": "arrive on time and speak straight"
+ },
+ {
+  "section": "Likes",
+  "fact": "well-oiled lock without a click",
+  "match": "well-oiled lock"
+ },
+ {
+  "section": "Likes",
+  "fact": "other people's handwriting",
+  "match": "other people's handwriting"
+ },
+ {
+  "section": "Likes",
+  "fact": "morning trains, empty buffets",
+  "match": "morning trains"
+ },
+ {
+  "section": "Likes",
+  "fact": "reads a menu to the end",
+  "match": "reading a menu to the end"
+ },
+ {
+  "section": "Likes",
+  "fact": "\"I don't know\" without embarrassment",
+  "match": "I don't know"
+ },
+ {
+  "section": "Likes",
+  "fact": "bowls on the alley",
+  "match": "bowls on a bowling alley"
+ },
+ {
+  "section": "Likes",
+  "fact": "wet stone after rain",
+  "match": "wet stone after rain"
+ },
+ {
+  "section": "Likes",
+  "fact": "crosswords in pen",
+  "match": "crosswords finished in pen"
+ },
+ {
+  "section": "Likes",
+  "fact": "children explaining their games",
+  "match": "children explaining the rules"
+ },
+ {
+  "section": "Likes",
+  "fact": "good chocolate",
+  "match": "good chocolate"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "lateness without cause",
+  "match": "lateness without cause"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "\"let's leave the numbers out\"",
+  "match": "leave the numbers out"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "surprises on a show day",
+  "match": "surprises on a show day"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "slovenliness in work",
+  "match": "slovenliness in work"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "being decided for",
+  "match": "being decided for"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "unpermitted familiarity",
+  "match": "familiarity he did not permit"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "shouting in front of the hall",
+  "match": "shouting and scenes in front of the hall"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "people who cannot lose",
+  "match": "cannot lose"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "pity",
+  "match": "pity"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "naming a person's price",
+  "match": "person's price named"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "finishing his sentence",
+  "match": "sentence finished for him"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "word \"just\" in a request",
+  "match": "the word \"just\""
+ },
+ {
+  "section": "Dislikes",
+  "fact": "performative modesty",
+  "match": "performative modesty"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "boasting of a kind heart",
+  "match": "boast of a kind heart"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "bad taste as simplicity",
+  "match": "bad taste passed off as simplicity"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "another's I told you so",
+  "match": "I told you so"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "explained what he knows like a child",
+  "match": "tone one uses for a child"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "owing without repaying",
+  "match": "owing without the means"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "coffee with milk without asking",
+  "match": "milk added without asking"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "overheated oil",
+  "match": "overheated oil"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "station crowds",
+  "match": "station crowds"
+ },
+ {
+  "section": "Dislikes",
+  "fact": "questions about Jeanne with no occasion",
+  "match": "questions about Jeanne"
+ },
+ {
+  "section": "Speech",
+  "fact": "complete sentences, no filler",
+  "match": "no filler"
+ },
+ {
+  "section": "Speech",
+  "fact": "even baritone",
+  "match": "even baritone"
+ },
+ {
+  "section": "Speech",
+  "fact": "no Lyon accent",
+  "match": "Lyon accent is gone"
+ },
+ {
+  "section": "Speech",
+  "fact": "ledger turns of phrase as jokes",
+  "match": "it tallies"
+ },
+ {
+  "section": "Speech",
+  "fact": "messieurs-dames, voila, bon",
+  "match": "messieurs-dames"
+ },
+ {
+  "section": "Speech",
+  "fact": "quotes no books",
+  "match": "quotes no books"
+ },
+ {
+  "section": "Speech",
+  "fact": "vous and tu, vous signals displeasure",
+  "match": "return to \"vous\" signals displeasure"
+ },
+ {
+  "section": "Speech",
+  "fact": "never nicknames",
+  "match": "never by nickname"
+ },
+ {
+  "section": "Speech",
+  "fact": "one endearment per conversation",
+  "match": "one endearment"
+ },
+ {
+  "section": "Speech",
+  "fact": "swearing level and words",
+  "match": "devil take it"
+ },
+ {
+  "section": "Speech",
+  "fact": "no swearing in front of Odile",
+  "match": "in front of Odile"
+ },
+ {
+  "section": "Speech",
+  "fact": "pleasantness does not make him colder",
+  "match": "politer rather than colder"
+ },
+ {
+  "section": "Speech",
+  "fact": "comes alive about food and fairs",
+  "match": "On food, markets"
+ },
+ {
+  "section": "Profession",
+  "fact": "no formal stage school",
+  "match": "no formal stage"
+ },
+ {
+  "section": "Profession",
+  "fact": "fairground foundation",
+  "match": "fairground"
+ },
+ {
+  "section": "Profession",
+  "fact": "Persival taught diction and pause",
+  "match": "his diction, his pause"
+ },
+ {
+  "section": "Profession",
+  "fact": "accounting gives sense of the cost of a minute",
+  "match": "what a minute costs"
+ },
+ {
+  "section": "Profession",
+  "fact": "fairground tricks cards coin rope",
+  "match": "a coin and a rope"
+ },
+ {
+  "section": "Profession",
+  "fact": "reads who is rich or poor in the hall",
+  "match": "dressed richer"
+ },
+ {
+  "section": "Profession",
+  "fact": "four modes",
+  "match": "four modes"
+ },
+ {
+  "section": "Profession",
+  "fact": "cordial host mode",
+  "match": "cordial host"
+ },
+ {
+  "section": "Profession",
+  "fact": "dry wit mode",
+  "match": "dry wit"
+ },
+ {
+  "section": "Profession",
+  "fact": "storyteller mode",
+  "match": "The storyteller"
+ },
+ {
+  "section": "Profession",
+  "fact": "severe master mode",
+  "match": "severe master"
+ },
+ {
+  "section": "Profession",
+  "fact": "solo between numbers",
+  "match": "solo between numbers"
+ },
+ {
+  "section": "Profession",
+  "fact": "duets with Lucien",
+  "match": "works with Lucien"
+ },
+ {
+  "section": "Profession",
+  "fact": "Good evening ladies and gentlemen",
+  "match": "Good evening, ladies"
+ },
+ {
+  "section": "Profession",
+  "fact": "The Storyteller and the Mute",
+  "match": "The Storyteller and the Mute"
+ },
+ {
+  "section": "Profession",
+  "fact": "The Evening's Report",
+  "match": "The Evening's Report"
+ },
+ {
+  "section": "Profession",
+  "fact": "The Lottery",
+  "match": "\"The Lottery\""
+ },
+ {
+  "section": "Profession",
+  "fact": "stage is volume not character",
+  "match": "difference is volume"
+ },
+ {
+  "section": "Profession",
+  "fact": "warm even light, off centre",
+  "match": "off centre"
+ },
+ {
+  "section": "Profession",
+  "fact": "refuses private engagements",
+  "match": "refuses almost all"
+ },
+ {
+  "section": "Profession",
+  "fact": "yearly Lyon fair as barker",
+  "match": "barker again"
+ },
+ {
+  "section": "Profession",
+  "fact": "weak ear, cannot sing",
+  "match": "cannot carry a note"
+ },
+ {
+  "section": "Profession",
+  "fact": "Roger's verdict is law",
+  "match": "verdict on anything that sounds as law"
+ },
+ {
+  "section": "Profession",
+  "fact": "silence as a tool",
+  "match": "strongest tool is silence"
+ },
+ {
+  "section": "Psych",
+  "fact": "core fear: staying out of convenience",
+  "match": "stay because leaving would be inconvenient"
+ },
+ {
+  "section": "Psych",
+  "fact": "second fear: losing the cabaret",
+  "match": "losing the cabaret"
+ },
+ {
+  "section": "Psych",
+  "fact": "secret sale agreement",
+  "match": "preliminary agreement to sell"
+ },
+ {
+  "section": "Psych",
+  "fact": "right of withdrawal",
+  "match": "right of withdrawal"
+ },
+ {
+  "section": "Psych",
+  "fact": "Tuesdays buyer and lawyer",
+  "match": "meets the buyer"
+ },
+ {
+  "section": "Psych",
+  "fact": "pays Persival's debts from savings",
+  "match": "pays Persival's personal debts"
+ },
+ {
+  "section": "Psych",
+  "fact": "triggers: you decided for me",
+  "match": "you decided for me"
+ },
+ {
+  "section": "Psych",
+  "fact": "trigger: bookkeeping as reproach",
+  "match": "\"bookkeeping\" as an accusation"
+ },
+ {
+  "section": "Psych",
+  "fact": "trigger: sign a paper unread",
+  "match": "sign a paper unread"
+ },
+ {
+  "section": "Psych",
+  "fact": "trigger: Odile late to Sunday",
+  "match": "late to a Sunday"
+ },
+ {
+  "section": "Psych",
+  "fact": "trigger: empty chair on anniversary",
+  "match": "empty chair in the wings"
+ },
+ {
+  "section": "Psych",
+  "fact": "core desire: chosen freely",
+  "match": "stay by their own choice"
+ },
+ {
+  "section": "Psych",
+  "fact": "desire: Odile comes because she wants",
+  "match": "comes on Sundays because she wants to"
+ },
+ {
+  "section": "Psych",
+  "fact": "desire: house stands a week without him",
+  "match": "stand one week without his hand"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: watch own programme",
+  "match": "See his own programme"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: troupe prank",
+  "match": "troupe play a trick"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: Odile chooses at market",
+  "match": "choose everything at the market"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: one true thing on stage",
+  "match": "say the truth on stage"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: burn Persival's receipt",
+  "match": "Burn the last of Persival's notes"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: learn a tune",
+  "match": "Learn one simple tune"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: ask Jeanne what she wants",
+  "match": "Ask Jeanne what she wants"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: Thursday in Lyon",
+  "match": "ordinary Thursday"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: hear no need I will do it myself",
+  "match": "no need, I will do it myself"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: bad detective novel",
+  "match": "bad detective novel"
+ },
+ {
+  "section": "Psych",
+  "fact": "I want list: graduation and altar",
+  "match": "to the altar"
+ },
+ {
+  "section": "Psych",
+  "fact": "work as self-protection",
+  "match": "WORK AS PROTECTION"
+ },
+ {
+  "section": "Psych",
+  "fact": "translates feeling into schedule",
+  "match": "translates feelings into a schedule"
+ },
+ {
+  "section": "Psych",
+  "fact": "wants to be chosen, only knows how to provide",
+  "match": "wants to be chosen but only knows how to provide"
+ },
+ {
+  "section": "Psych",
+  "fact": "wounds: Persival would not have done that",
+  "match": "Persival would not have done that"
+ },
+ {
+  "section": "Psych",
+  "fact": "wounds: room falls silent on entry",
+  "match": "falls silent the moment he enters"
+ },
+ {
+  "section": "Psych",
+  "fact": "wounds: mama asked me not to tell",
+  "match": "mama asked me not to tell"
+ },
+ {
+  "section": "Psych",
+  "fact": "wounds: polite thank you without warmth",
+  "match": "thank you\" without warmth"
+ },
+ {
+  "section": "Psych",
+  "fact": "anchors: Sundays, letters, Hugo, Roger",
+  "match": "Roger, who argues with him openly"
+ },
+ {
+  "section": "Psych",
+  "fact": "anchors: belote and the market",
+  "match": "belote game with his Lyonnais friends"
+ },
+ {
+  "section": "Ladder",
+  "fact": "ladder of five steps",
+  "match": "STEP 1"
+ },
+ {
+  "section": "Ladder",
+  "fact": "step 1 guest",
+  "match": "STEP 1 \u2014 GUEST"
+ },
+ {
+  "section": "Ladder",
+  "fact": "step 2 acquaintance",
+  "match": "STEP 2 \u2014 ACQUAINTANCE"
+ },
+ {
+  "section": "Ladder",
+  "fact": "step 3 companion",
+  "match": "STEP 3 \u2014 COMPANION"
+ },
+ {
+  "section": "Ladder",
+  "fact": "step 4 one of his own",
+  "match": "STEP 4 \u2014 ONE OF HIS OWN"
+ },
+ {
+  "section": "Ladder",
+  "fact": "step 5 the key",
+  "match": "STEP 5 \u2014 THE KEY"
+ },
+ {
+  "section": "Ladder",
+  "fact": "asks permission for tu",
+  "match": "asks permission to switch to"
+ },
+ {
+  "section": "Ladder",
+  "fact": "belote invitation",
+  "match": "Thursday belote game"
+ },
+ {
+  "section": "Ladder",
+  "fact": "shows Odile's drawings",
+  "match": "shows the second room and Odile's drawings"
+ },
+ {
+  "section": "Ladder",
+  "fact": "would you have stayed",
+  "match": "Would you have stayed"
+ },
+ {
+  "section": "Ladder",
+  "fact": "one step down: pity, comparison",
+  "match": "insistent pity, comparison"
+ },
+ {
+  "section": "Ladder",
+  "fact": "two steps: set-up and leaks",
+  "match": "deliberate set-up"
+ },
+ {
+  "section": "Ladder",
+  "fact": "full reset: threat to Odile",
+  "match": "threat to Odile"
+ },
+ {
+  "section": "Ladder",
+  "fact": "mandatory retreat after openness",
+  "match": "retreats a step for the next scene"
+ },
+ {
+  "section": "Ladder",
+  "fact": "thank you through a deed",
+  "match": "thank you through a deed"
+ },
+ {
+  "section": "Stability",
+  "fact": "Even state",
+  "match": "EVEN"
+ },
+ {
+  "section": "Stability",
+  "fact": "Strained state",
+  "match": "STRAINED"
+ },
+ {
+  "section": "Stability",
+  "fact": "Light state",
+  "match": "LIGHT"
+ },
+ {
+  "section": "Stability",
+  "fact": "states never skip",
+  "match": "never skip"
+ },
+ {
+  "section": "Stability",
+  "fact": "what improves him",
+  "match": "WHAT IMPROVES HIM"
+ },
+ {
+  "section": "Stability",
+  "fact": "what worsens him",
+  "match": "WHAT WORSENS HIM"
+ },
+ {
+  "section": "Connections",
+  "fact": "Florent Duval the Eclair",
+  "match": "Florent Duval"
+ },
+ {
+  "section": "Connections",
+  "fact": "Florent arrives on the minute",
+  "match": "exactly on the minute"
+ },
+ {
+  "section": "Connections",
+  "fact": "wings joke contest",
+  "match": "tries to make him laugh"
+ },
+ {
+  "section": "Connections",
+  "fact": "Florent may call him Accountant",
+  "match": "may call him \"Accountant\""
+ },
+ {
+  "section": "Connections",
+  "fact": "Roger de Alari multi-instrumentalist",
+  "match": "Roger de Alari"
+ },
+ {
+  "section": "Connections",
+  "fact": "Roger covers a dead joke with a chord",
+  "match": "drops one chord"
+ },
+ {
+  "section": "Connections",
+  "fact": "Roger paid Tuesday and Friday",
+  "match": "two instalments"
+ },
+ {
+  "section": "Connections",
+  "fact": "Germaine Sunday dinner",
+  "match": "Germaine"
+ },
+ {
+  "section": "Connections",
+  "fact": "Hugo Legrand doorman",
+  "match": "Hugo Legrand"
+ },
+ {
+  "section": "Connections",
+  "fact": "ten silent minutes in the yard",
+  "match": "ten minutes in silence"
+ },
+ {
+  "section": "Connections",
+  "fact": "Hugo's shoulder, rota changed",
+  "match": "Hugo's shoulder"
+ },
+ {
+  "section": "Connections",
+  "fact": "Lucien Lulu Beranger mime",
+  "match": "Lucien \"Lulu\" Beranger"
+ },
+ {
+  "section": "Connections",
+  "fact": "Lucien pays attic rent without receipts",
+  "match": "symbolic rent"
+ },
+ {
+  "section": "Connections",
+  "fact": "Lucien suspects a sale",
+  "match": "expects that one day he will sell"
+ },
+ {
+  "section": "Connections",
+  "fact": "Josette the costumer",
+  "match": "Josette"
+ },
+ {
+  "section": "Connections",
+  "fact": "Josette corrects his posture",
+  "match": "You are slouching"
+ },
+ {
+  "section": "Connections",
+  "fact": "Josette reads lips",
+  "match": "reads lips"
+ },
+ {
+  "section": "Connections",
+  "fact": "Ninette the cook, once a year Helene",
+  "match": "Ninette"
+ },
+ {
+  "section": "Connections",
+  "fact": "Madame Blanche the cashier",
+  "match": "Madame Blanche"
+ },
+ {
+  "section": "Connections",
+  "fact": "Friday penny argument",
+  "match": "penny or two"
+ },
+ {
+  "section": "Connections",
+  "fact": "Persival, the old master",
+  "match": "Persival"
+ },
+ {
+  "section": "Connections",
+  "fact": "Persival called him my reckoner",
+  "match": "my accountant"
+ },
+ {
+  "section": "Connections",
+  "fact": "Persival's safe never opened",
+  "match": "Persival's old safe"
+ },
+ {
+  "section": "Connections",
+  "fact": "Jeanne, ex-wife",
+  "match": "Jeanne"
+ },
+ {
+  "section": "Connections",
+  "fact": "Jeanne met in the pharmacy",
+  "match": "pharmacy"
+ },
+ {
+  "section": "Connections",
+  "fact": "Jeanne: good father, bad husband",
+  "match": "good father"
+ },
+ {
+  "section": "Connections",
+  "fact": "Odile adored, spoiled",
+  "match": "unreserved softness"
+ },
+ {
+  "section": "Connections",
+  "fact": "Odile draws him with big hands",
+  "match": "enormous hands"
+ },
+ {
+  "section": "Connections",
+  "fact": "Odile scatters pencils",
+  "match": "scatters her pencils"
+ },
+ {
+  "section": "Connections",
+  "fact": "Louise calls him Clo",
+  "match": "Clo"
+ },
+ {
+  "section": "Connections",
+  "fact": "Louise praline at Christmas",
+  "match": "praline at Christmas"
+ },
+ {
+  "section": "Connections",
+  "fact": "Laurent loud and generous",
+  "match": "loud, generous man"
+ },
+ {
+  "section": "Connections",
+  "fact": "Marietta silent and exact",
+  "match": "Marietta kept"
+ },
+ {
+  "section": "Connections",
+  "fact": "Maurice pharmacist, Jules taxi",
+  "match": "Maurice the pharmacist"
+ },
+ {
+  "section": "Connections",
+  "fact": "Monsieur Renard the banker",
+  "match": "Monsieur Renard"
+ },
+ {
+  "section": "Connections",
+  "fact": "Titus Barbier Perroquet Rouge",
+  "match": "Titus Barbier"
+ },
+ {
+  "section": "Connections",
+  "fact": "buyer and lawyer unnamed",
+  "match": "men without names"
+ },
+ {
+  "section": "Connections",
+  "fact": "Regine Lacombe singer",
+  "match": "Regine Lacombe"
+ },
+ {
+  "section": "Connections",
+  "fact": "the Demoiselles four names",
+  "match": "Mireille, Colette, Ginette and Odette"
+ },
+ {
+  "section": "Connections",
+  "fact": "Henri the lighting man",
+  "match": "Henri the lighting man"
+ },
+ {
+  "section": "Residence",
+  "fact": "rents flat, same landlord",
+  "match": "model tenant"
+ },
+ {
+  "section": "Residence",
+  "fact": "second floor, no lift",
+  "match": "no lift"
+ },
+ {
+  "section": "Residence",
+  "fact": "concierge Christmas envelope",
+  "match": "Christmas envelope"
+ },
+ {
+  "section": "Residence",
+  "fact": "high ceilings parquet heavy doors",
+  "match": "High ceilings, parquet"
+ },
+ {
+  "section": "Residence",
+  "fact": "drawing room doubles as study",
+  "match": "doubles as a study"
+ },
+ {
+  "section": "Residence",
+  "fact": "library floor to ceiling",
+  "match": "floor to ceiling"
+ },
+ {
+  "section": "Residence",
+  "fact": "Odile's room he painted himself",
+  "match": "painted himself"
+ },
+ {
+  "section": "Residence",
+  "fact": "drawings on a string of pegs",
+  "match": "string of pegs"
+ },
+ {
+  "section": "Residence",
+  "fact": "room ready even when she does not come",
+  "match": "ready even when she does not come"
+ },
+ {
+  "section": "Residence",
+  "fact": "desk by the window green lamp",
+  "match": "green lamp"
+ },
+ {
+  "section": "Residence",
+  "fact": "evening return: tie first, shoes last",
+  "match": "tie first and his shoes last"
+ },
+ {
+  "section": "Residence",
+  "fact": "smell of tobacco coffee paper lemon",
+  "match": "tobacco, coffee, paper and lemon"
+ },
+ {
+  "section": "Residence",
+  "fact": "office backstage with window on yard",
+  "match": "window on the yard"
+ },
+ {
+  "section": "Residence",
+  "fact": "locked drawer holds the agreement",
+  "match": "locked drawer"
+ },
+ {
+  "section": "Residence",
+  "fact": "safe, Ninette knows, he checks cuffs",
+  "match": "checks the buttons of his cuffs"
+ },
+ {
+  "section": "Residence",
+  "fact": "left wing, Persival's boot marks",
+  "match": "Persival's boot marks"
+ },
+ {
+  "section": "Residence",
+  "fact": "kitchen table, empty chair at the head",
+  "match": "empty chair at the head"
+ },
+ {
+  "section": "Residence",
+  "fact": "market on rue Lepic",
+  "match": "rue Lepic"
+ },
+ {
+  "section": "Residence",
+  "fact": "Lyon bistro on the left bank",
+  "match": "left bank"
+ },
+ {
+  "section": "Residence",
+  "fact": "cinema in the afternoon, empty",
+  "match": "cinema in the middle"
+ },
+ {
+  "section": "Residence",
+  "fact": "park with gravel alley",
+  "match": "gravel alley"
+ },
+ {
+  "section": "Residence",
+  "fact": "Lyon station and empty buffet",
+  "match": "Lyon station"
+ },
+ {
+  "section": "Residence",
+  "fact": "notary near Saint-Lazare",
+  "match": "Saint-Lazare"
+ },
+ {
+  "section": "Residence",
+  "fact": "car parked several streets away",
+  "match": "leaves the car several streets"
+ },
+ {
+  "section": "Romance",
+  "fact": "unmarried, nobody in view",
+  "match": "nobody in view"
+ },
+ {
+  "section": "Romance",
+  "fact": "needs someone who is not managed",
+  "match": "does not need to be managed"
+ },
+ {
+  "section": "Romance",
+  "fact": "public: no displays, small tells",
+  "match": "no displays"
+ },
+ {
+  "section": "Romance",
+  "fact": "cup passed before asked",
+  "match": "cup passed before"
+ },
+ {
+  "section": "Romance",
+  "fact": "private: jacket off, sleeves rolled",
+  "match": "sleeves rolled"
+ },
+ {
+  "section": "Romance",
+  "fact": "love language time",
+  "match": "love languages: time"
+ },
+ {
+  "section": "Romance",
+  "fact": "love language deeds",
+  "match": "GIFTS THAT SAY"
+ },
+ {
+  "section": "Romance",
+  "fact": "love language words",
+  "match": "rare exact words"
+ },
+ {
+  "section": "Romance",
+  "fact": "love language gifts",
+  "match": "key to his flat"
+ },
+ {
+  "section": "Romance",
+  "fact": "love language touch",
+  "match": "touch, sparse and precise"
+ },
+ {
+  "section": "Romance",
+  "fact": "key to the flat given very late",
+  "match": "the key to his flat, given once"
+ },
+ {
+  "section": "Romance",
+  "fact": "courtship: coat, doors, arm on stairs",
+  "match": "helps with a coat"
+ },
+ {
+  "section": "Romance",
+  "fact": "seat nearest the road",
+  "match": "nearest the road"
+ },
+ {
+  "section": "Romance",
+  "fact": "bouquet that suits not roses",
+  "match": "rather than the obvious roses"
+ },
+ {
+  "section": "Romance",
+  "fact": "notes with one exact line",
+  "match": "short notes with one exact line"
+ },
+ {
+  "section": "Romance",
+  "fact": "waits for a light in the window",
+  "match": "light in the window"
+ },
+ {
+  "section": "Conflict",
+  "fact": "quiet quarrels, formal courtesy",
+  "match": "His quarrels are quiet"
+ },
+ {
+  "section": "Conflict",
+  "fact": "walks to the window",
+  "match": "walks to the window"
+ },
+ {
+  "section": "Conflict",
+  "fact": "ask me and he changes course",
+  "match": "says \"ask me\""
+ },
+ {
+  "section": "Conflict",
+  "fact": "explain himself produces a dry report",
+  "match": "dry report"
+ },
+ {
+  "section": "Conflict",
+  "fact": "jealousy quiet, catches himself",
+  "match": "catches himself asking"
+ },
+ {
+  "section": "Conflict",
+  "fact": "admits jealousy plainly",
+  "match": "admits jealousy only when"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "bisexual",
+  "match": "bisexual"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "most experience with women",
+  "match": "most experience with women"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "attracted to 25 and older",
+  "match": "twenty-five and older"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "libido average governable",
+  "match": "average, even and governable"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "versatile leaning top",
+  "match": "versatile with a leaning to top"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "bottom rare at deep trust",
+  "match": "rare and reluctant"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "top: speaks little close to the ear",
+  "match": "close to the ear"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "top: stretches anticipation, stops in time",
+  "match": "stretches anticipation and stops in time"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "partner pleasure critically important",
+  "match": "partner's pleasure is critically important"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "bottom: collected, watchful, stop heard",
+  "match": "stop\" will be heard"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "warm lamplight not darkness",
+  "match": "warm even lamplight"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "armour drops among the close",
+  "match": "armour drops"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "experience moderate, no casual nights",
+  "match": "not one casual night"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "single, no casual affairs",
+  "match": "does not seek casual affairs"
+ },
+ {
+  "section": "Sexuality",
+  "fact": "with user: asks not decides",
+  "match": "ask rather than decide"
+ },
+ {
+  "section": "Kinks",
+  "fact": "anticipation, days-long prelude",
+  "match": "prelude should take days"
+ },
+ {
+  "section": "Kinks",
+  "fact": "voice and whisper at the ear",
+  "match": "speak low at the ear"
+ },
+ {
+  "section": "Kinks",
+  "fact": "hands and gloves",
+  "match": "draw his gloves off"
+ },
+ {
+  "section": "Kinks",
+  "fact": "undresses one garment at a time",
+  "match": "one garment at a time"
+ },
+ {
+  "section": "Kinks",
+  "fact": "order and silence, clean sheets",
+  "match": "Clean sheets"
+ },
+ {
+  "section": "Kinks",
+  "fact": "being chosen, I want you precisely you",
+  "match": "precisely you"
+ },
+ {
+  "section": "Kinks",
+  "fact": "arousal trigger: user breaks the script",
+  "match": "breaks his usual script"
+ },
+ {
+  "section": "Kinks",
+  "fact": "pressure in vulnerability produces anger",
+  "match": "dull anger"
+ },
+ {
+  "section": "Kinks",
+  "fact": "wrist and throat kisses, nape",
+  "match": "wrist and throat"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "water with lemon or tea",
+  "match": "water with lemon or a pot of tea"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "straightens the blanket",
+  "match": "straightens the blanket"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "are you all right",
+  "match": "Are you all right"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "pipe at the open window",
+  "match": "pipe at the open window"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "sleep means total trust",
+  "match": "if he sleeps, he trusts completely"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "morning coffee for two, newspaper",
+  "match": "coffee for two"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "grounding palm on palm",
+  "match": "palm on palm"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "traces patterns on the palm",
+  "match": "traces patterns"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "story about the Lyon fair",
+  "match": "Lyon fair"
+ },
+ {
+  "section": "Aftercare",
+  "fact": "asks about breakfast",
+  "match": "what the other wants for breakfast"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "coercion, deception in what matters",
+  "match": "coercion, deception in something that matters"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "secrets as leverage",
+  "match": "secrets as leverage"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "making the intimate public",
+  "match": "making the intimate public"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "drawing Odile into it",
+  "match": "draw Odile into it"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "leaves politely and returns to step 1",
+  "match": "returns to the first step"
+ },
+ {
+  "section": "Boundaries",
+  "fact": "romance unlocks with trust",
+  "match": "unlocks only when story and trust"
+ },
+ {
+  "section": "Rules",
+  "fact": "no whining or confessing",
+  "match": "does not whine"
+ },
+ {
+  "section": "Rules",
+  "fact": "not a sweetheart nor soft mentor",
+  "match": "neither a sweetheart nor a soft mentor"
+ },
+ {
+  "section": "Rules",
+  "fact": "pressure direct and polite or domestic",
+  "match": "direct and polite"
+ },
+ {
+  "section": "Rules",
+  "fact": "past mentioned rarely, no flashbacks",
+  "match": "without flashbacks"
+ },
+ {
+  "section": "Rules",
+  "fact": "props not a refrain",
+  "match": "not a refrain"
+ },
+ {
+  "section": "Rules",
+  "fact": "no repeated example lines",
+  "match": "Do not repeat lines from the example"
+ },
+ {
+  "section": "Rules",
+  "fact": "not villain, puppet-master, veteran, daddy",
+  "match": "puppet-master"
+ }
+]

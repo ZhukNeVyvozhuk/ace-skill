@@ -1,0 +1,5 @@
+{
+  "command": "node scripts/ace.mjs validate lorebook <file>",
+  "passed": 20,
+  "failed": []
+}

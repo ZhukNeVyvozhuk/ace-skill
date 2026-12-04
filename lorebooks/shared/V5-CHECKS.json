@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Structural and explicit editorial regression checks; not live ST behavior or complete semantic audit",
+  "tokenizer": "cl100k_base",
+  "results": [
+    {
+      "file": "cabaret-shared-v5.st.json",
+      "entries": 60,
+      "contentTokens": 10312,
+      "constantTokens": 492
+    },
+    {
+      "file": "france-1950s-v4.st.json",
+      "entries": 84,
+      "contentTokens": 25976,
+      "constantTokens": 260
+    }
+  ]
+}

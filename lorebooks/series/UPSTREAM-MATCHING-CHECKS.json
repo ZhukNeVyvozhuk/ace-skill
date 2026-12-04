@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "upstream": {
+    "commit": "82b64a45c34facbc98ff4b9f33c067d3ccab6a17",
+    "url": "https://github.com/SillyTavern/SillyTavern/blob/82b64a45c34facbc98ff4b9f33c067d3ccab6a17/public/scripts/world-info.js",
+    "scope": "parseRegexFromString, matchKeys, secondary logic, scan-depth buffer separators, initial message-count delay"
+  },
+  "downloadSha256": "111c7f47945839e75b021e09bdbb112a54f0a9b7857d2b95435f573efc7cd9a5",
+  "reviewedMatcherExcerptSha256": "0a512556835caa4c3f68a765b12d803af2895382e8748eeaa1775106e772d45f",
+  "uniqueKeys": 4263,
+  "comparisons": 238728,
+  "scope": "Differential key matching only, using upstream parseRegexFromString/matchKeys and a minimal string-transform stub. No full WI runtime."
+}

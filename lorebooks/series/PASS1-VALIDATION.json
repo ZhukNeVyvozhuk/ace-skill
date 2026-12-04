@@ -1,0 +1,5 @@
+{
+  "tool": "node scripts/ace.mjs validate lorebook",
+  "passed": 20,
+  "failed": []
+}

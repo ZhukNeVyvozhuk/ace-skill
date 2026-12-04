@@ -1,0 +1,1162 @@
+{
+  "status": "PASS",
+  "books": 22,
+  "sourceEntries": 834,
+  "exportEntries": 836,
+  "executions": 624,
+  "liveImportVerified": false,
+  "scope": "JSON syntax, embedded JS VM execution, exact source preservation/reconstruction, entry-data agreement and sequential six-script smoke tests. Native Janitor importer envelope and engine limits not verified.",
+  "outputs": [
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/claude/Claude_Niel_1_Core_Persona-3.json#24"
+      ]
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/claude/Claude_Niel_1_Core_Persona-3.json#20"
+      ]
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_1_Core_Persona-3.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/claude/Claude_Niel_2_History_and_Cast-3.json#10"
+      ]
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_2_History_and_Cast-3.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_3_World_Places_and_Secrets-3.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json#5"
+      ]
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "pass2/hugo/TEST2_hugo_lorebook_1_character.json#34"
+      ]
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "pass2/hugo/TEST2_hugo_lorebook_1_character.json#11"
+      ]
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_1_character.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_2_past_family.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json#6"
+      ]
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "pass2/hugo/TEST2_hugo_lorebook_3_cabaret_cast.json#3"
+      ]
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_3_cabaret_cast.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json#0"
+      ]
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "hugo/TEST2_hugo_lorebook_4_intimacy.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "pass2/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json#4:public"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json#4:public",
+        "pass2/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json#4:intimate"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB2_Personality_Psychology_Trust_OPT_v1.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": [
+        "pass2/florent/Florent_LB3_Craft_Speech_Scripts_OPT_v1.json#0"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json#4"
+      ]
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "florent/Florent_LB4_Connections_World_Romance_OPT_v1.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json#4:public"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json#4:public",
+        "pass2/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json#4:intimate"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.json#19"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB2_Personality_Psychology_Trust_OPT_v2.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#40",
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#13",
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": [
+        "pass2/lucien/Lucien_LB3_Craft_Speech_Scripts_OPT_v2.json#1"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#20"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#62",
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#61",
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#58",
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#22",
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#20",
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#14"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json#41"
+      ]
+    },
+    {
+      "file": "lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB1_Identity_Appearance_Origins.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB2_Personality_Psychology_Trust.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB3_Craft_Speech_Scripts.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": [
+        "pass2/roger/Roger_LB3_Craft_Speech_Scripts.json#0"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "Good evening.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "pass2/roger/Roger_LB4_Connections_World_Romance.json#2"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "pass2/roger/Roger_LB4_Connections_World_Romance.json#3"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": []
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "pass2/roger/Roger_LB4_Connections_World_Romance.json#42",
+        "pass2/roger/Roger_LB4_Connections_World_Romance.json#37"
+      ]
+    },
+    {
+      "file": "roger/Roger_LB4_Connections_World_Romance.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": []
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16",
+        "source/shared/cabaret-shared-v5.st.json#57"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/cabaret-shared-v5.st.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": [
+        "source/shared/cabaret-shared-v5.st.json#0",
+        "source/shared/cabaret-shared-v5.st.json#16"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "Good evening.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "Люсьен вошёл в гримёрку.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "Клод принёс чай.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "A kiss and a gentle touch.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "Он нежно поцеловал его.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "iris and vanilla cologne",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "cold cream and chicory coffee",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "During sex: genitals, intimate details.",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    },
+    {
+      "file": "shared/france-1950s-v4.st.janitor.json",
+      "text": "myself, shelf, topcoat",
+      "active": [
+        "source/shared/france-1950s-v4.st.json#0",
+        "source/shared/france-1950s-v4.st.json#1"
+      ]
+    }
+  ]
+}

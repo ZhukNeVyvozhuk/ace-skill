@@ -1,0 +1,721 @@
+{
+  "books": 22,
+  "entries": 834,
+  "enabled": 818,
+  "constants": 7,
+  "emptyPrimary": [],
+  "invalidRegex": [],
+  "sensitiveTitleReview": [
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_3_World_Places_and_Secrets-3.json",
+      "uid": 16,
+      "title": "🔒 SECRET — sale agreement, Tuesdays, Persival's debts",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 30
+    },
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": 9,
+      "title": "🔥 SEXUALITY — orientation, libido, experience, limits",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 8
+    },
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": 10,
+      "title": "🔞 INTIMACY — dynamics, as top, as bottom",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 15
+    },
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": 11,
+      "title": "🔞 INTIMACY — behavior in closeness",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 15
+    },
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": 12,
+      "title": "🔞 INTIMACY — kinks & arousal triggers",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 15
+    },
+    {
+      "file": "lorebooks/series/pass2/claude/Claude_Niel_4_Trust_Romance_and_Intimacy-3.json",
+      "uid": 13,
+      "title": "🔞 INTIMACY — post-coital behavior",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 15
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_1_character.json",
+      "uid": 14,
+      "title": "🔒 Trust: steps 4–5 & signs of trust",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 12
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_1_character.json",
+      "uid": 27,
+      "title": "🔒 Core fear: becoming his father",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 6
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "uid": 4,
+      "title": "🔒 The letter about Celeste",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 8
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "uid": 7,
+      "title": "🔒 Story: the rifle butt (the brow scar)",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 8
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "uid": 8,
+      "title": "🔒 Story: the goat",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": false,
+      "preventRecursion": true,
+      "delay": 6
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_2_past_family.json",
+      "uid": 9,
+      "title": "🔒 Story: the bullet in the shoulder",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": false,
+      "preventRecursion": true,
+      "delay": 6
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "uid": 3,
+      "title": "🔒 Intimacy: role, behaviour, size & limits",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 10
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "uid": 4,
+      "title": "🔒 Intimacy: preferences, kinks & arousal triggers",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 10
+    },
+    {
+      "file": "lorebooks/series/pass2/hugo/TEST2_hugo_lorebook_4_intimacy.json",
+      "uid": 5,
+      "title": "🔒 After intimacy: post-coital behaviour",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 10
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB1_Identity_Appearance_Origins_OPT_v1.json",
+      "uid": 4,
+      "title": "Appearance — Marks, Intimate Details, Scent",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 26,
+      "title": "Sexuality — Orientation and Libido",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 27,
+      "title": "Sexuality — Dynamic (Versatile, Leaning Top)",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 28,
+      "title": "Sexuality — As a Top",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 29,
+      "title": "Sexuality — As a Bottom",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 30,
+      "title": "Sexuality — Behavior in Intimacy",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 31,
+      "title": "Sexuality — Experience",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 32,
+      "title": "Sexuality — When Single",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 33,
+      "title": "Sexuality — In a Relationship With {{user}}",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 34,
+      "title": "Sexuality — Boundaries (For the Author)",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 35,
+      "title": "Kink — Name Instead of Roles",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 36,
+      "title": "Kink — Mirrors and Eye Contact",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 37,
+      "title": "Kink — Dance Before Intimacy",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 38,
+      "title": "Kink — Silk, Satin, Ribbons and Hair by Permission",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 39,
+      "title": "Kink — Teasing Lead and the Consent Game",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 40,
+      "title": "Kink — Arousal Trigger ({{user}})",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 41,
+      "title": "Kink — Other",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 42,
+      "title": "Post-Coital Behavior — With {{user}}",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 43,
+      "title": "Post-Coital Behavior — With Strangers",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 44,
+      "title": "Post-Coital Behavior — Physical Grounding and Quiet Rituals",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/florent/Florent_LB4_Connections_World_Romance_OPT_v1.json",
+      "uid": 58,
+      "title": "Script 14 — Post-Coital Banter (Tasteful)",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB1_Identity_Appearance_Origins_OPT_v2.json",
+      "uid": 4,
+      "title": "Appearance — Marks, Intimate Details, Scent",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 34,
+      "title": "Sexuality — Orientation & Libido",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 35,
+      "title": "Sexuality — Dynamic (Versatile, Mostly Bottom)",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 36,
+      "title": "Sexuality — As a Bottom",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 37,
+      "title": "Sexuality — As a Top",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 38,
+      "title": "Sexuality — Behavior in Bed",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 39,
+      "title": "Sexuality — Experience",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 40,
+      "title": "Sexuality — Single Status & In a Relationship with {{user}}",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 41,
+      "title": "Intimate Details — Body",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 42,
+      "title": "Kink — Gloves Removed Finger by Finger",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 43,
+      "title": "Kink — Eye Contact & Playful Mimicry",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 44,
+      "title": "Kink — Arousal Trigger ({{user}})",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 45,
+      "title": "Kink — Surrender of Control",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 46,
+      "title": "Kink — Touch Anchoring",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 47,
+      "title": "Kink — The Smile Stays in Intimacy",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 48,
+      "title": "Kink — Flexibility as Advantage",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 49,
+      "title": "Kink — Other",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 50,
+      "title": "Post-Coital Behavior",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/lucien/Lucien_LB4_Connections_World_Romance_OPT_v2.json",
+      "uid": 64,
+      "title": "Script 14 — Romance: Intimacy (Tasteful) and Post-Coital Tenderness",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 33,
+      "title": "Sexuality — Orientation and Libido",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 34,
+      "title": "Sexuality — Dynamic (Versatile)",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 35,
+      "title": "Sexuality — As a Top",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 36,
+      "title": "Sexuality — As a Bottom",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 37,
+      "title": "Sexuality — Behavior in Intimacy",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 38,
+      "title": "Sexuality — Experience",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 39,
+      "title": "Sexuality — Single Status",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 40,
+      "title": "Sexuality — In a Relationship with {{user}}",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 41,
+      "title": "Sexuality — Boundaries (Author's Note)",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 42,
+      "title": "Intimate Details — Body",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 43,
+      "title": "Kink — Voice and Breath",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 44,
+      "title": "Kink — Tactile Rhythm and Movement",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 45,
+      "title": "Kink — Laughter in Bed",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 46,
+      "title": "Kink — Hands",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 47,
+      "title": "Kink — Playing for a Partner",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 48,
+      "title": "Kink — Teasing Pace",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 49,
+      "title": "Kink — Lazy Morning Caresses",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 50,
+      "title": "Kink — Betting Game",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 51,
+      "title": "Kink — Arousal Trigger ({{user}})",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 52,
+      "title": "Post-Coital Behavior — With {{user}}",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 53,
+      "title": "Post-Coital Behavior — Strangers and Fleeting Partners",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/series/pass2/roger/Roger_LB4_Connections_World_Romance.json",
+      "uid": 54,
+      "title": "Post-Coital Behavior — Typical Awkwardness",
+      "twoNonemptyGroups": true,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/shared/france-1950s-v4.st.json",
+      "uid": 61,
+      "title": "Sexuality, prostitution and moral order",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    },
+    {
+      "file": "lorebooks/shared/france-1950s-v4.st.json",
+      "uid": 62,
+      "title": "Homosexuality and queer life",
+      "twoNonemptyGroups": false,
+      "excludeRecursion": true,
+      "preventRecursion": true,
+      "delay": 0
+    }
+  ]
+}
